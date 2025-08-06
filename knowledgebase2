@@ -1,0 +1,1017 @@
+LEGAL FINANCIAL SERVICES BIBLE 
+Contents
+Introduction to the Legal Compendium of Ontop Financial Services	4
+Preliminary Statement	4
+UNITED STATES	6
+MONEY TRANSMISSION AND STORED VALUE	6
+Introduction	6
+BSA Travel Rule	11
+FATF Travel Rule	12
+FATF v. BSA Travel Rule	14
+State Law Overview	14
+Applicability of Money Transmission Statutes in the US	15
+Ontop’s Products Encompassing Money Transmission in the US	15
+Segregation of Funds	16
+Applicability of U.S. Money Transmission Laws	17
+You Sign	17
+Agent of the Payee Exemption	17
+Third-Party Transfers	20
+Ontop Wallet / Stored of Value	21
+Multistate MSB Licensing Agreement Program	26
+Florida MT Statute’s Definitions	27
+Florida Case Law and OFR Declaratory Statements and Enforcement Actions	29
+Florida Case Law	29
+OFR Enforcement Actions	30
+Violation of Permissible Investments	30
+Non-Compliance with Reporting Changes in Corporate Officers	30
+Unlicensed Money Transmission	30
+Commingling of funds, Inaccuracies Bank Account Reports	32
+Compliance Failures in Anti-Money Laundering Training and Reporting	32
+Surety Bond Compliance Failure	33
+Non-Compliance Reporting	33
+Erroneous Clients ACH Debit	36
+Title: Administrative Fine for Late Financial Audit Report Submission by CRE Consulting Group Inc.	36
+FinCen Registration Update Failure and Lack of Updated AML Program	37
+Reporting Omission of Enforcement Actions by Other States	37
+Commingling of Client’s Funds	37
+AML Program Deficiencies	38
+Lack of AML External Reviewed Program	38
+Failure to Maintain Required Operational and Financial Records	39
+OFR Declaratory Statements	40
+Allen & Overy Takeaways	42
+COLOMBIA	45
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE	45
+Money Transmission	45
+Digital Wallet (Stored Value)	45
+Prepaid Card	46
+Solicitation and Promotion Rule	47
+Conclusions	49
+PERU	50
+MONEY TRANSMISSION, STORED VALUE, AND PREPAID CARD	50
+Money Transmission	50
+Stored Value	50
+Solicitation and Promotion Rules	51
+Compliance with AML/KYC Regulations	51
+Regulatory Enforcement Agencies	52
+Prepaid Card	52
+How should e-money institutions operate according to  Law N° 29985?	53
+What are the conditions and restrictions for e-money accounts?	53
+Lazo Abogados’ Advice for Ontop	54
+Conclusion	55
+ARGENTINA	57
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE	57
+Regulatory Analysis	57
+Money Transmission	58
+Digital Wallet (Stored Value)	58
+MEXICO	62
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE	62
+Regulatory Analysis	62
+Money Transmission	62
+Stored Value	63
+Prepaid Card	63
+Solicitation and Promotion Rule	64
+Conclusion	65
+BRAZIL	66
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE	66
+Regulatory Analysis	66
+Money Transmission	66
+Stored Value (Digital Wallet)	67
+Prepaid Card	67
+Solicitation and Promotion Rules	67
+Legal Risks and Subsidiary Implications	68
+Conclusion	68
+ECUADOR	69
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE	69
+Regulatory Analysis	69
+Money Transmission and Digital Wallets	69
+Legal Risks and Implications	70
+Tax Compliance Considerations	70
+Solicitation and Promotion Rules	70
+Conclusion	71
+
+
+Introduction to the Legal Compendium of Ontop Financial Services
+
+Welcome to the comprehensive legal guide for Ontop financial services. This document serves as an authoritative resource designed to navigate the complex regulatory landscapes associated with the provision of financial services across various jurisdictions. As Ontop expands its operations globally, understanding the legal nuances and requirements of each region becomes paramount to ensuring compliance and fostering sustainable growth.
+The purpose of this guide is to address the diverse challenges and legal considerations related to money transmission, stored value, and the promotion and solicitation of financial services. It aims to dissect the regulatory frameworks in different countries, focusing on the nuances that could affect our services based on geographical location, target demographic, and the degree of exposure in each jurisdiction.
+Through this document, we will explore:
+? Regulatory Requirements: Detailed analysis of laws and regulations governing financial services such as money transmission and stored value facilities.
+? Jurisdictional Exposure: Examination of Ontop's exposure in various markets, emphasizing the legal implications and strategic considerations for each.
+? Promotion and Solicitation: Guidelines on how financial services can be marketed and sold across different regions, including permissible practices and common pitfalls.
+? Compliance Strategies: Practical strategies for adhering to local regulations while aligning with Ontop’s overarching business goals and ethical standards.
+This legal bible is intended to be a dynamic resource, evolving with regulatory changes and expanding as Ontop enters new markets. It is designed to assist legal professionals, executives, and team members in making informed decisions that align with both legal requirements and business objectives.
+By providing clear, thorough insights into the legalities of financial services, we aim to empower Ontop to operate efficiently and compliantly on a global scale.
+
+Preliminary Statement 
+
+Ontop is a Software-as-a-service global payroll solution for enterprises that allows companies worldwide to hire talent and pay their workforce through the Ontop Platform. The two main products that Ontop offers for contractors hiring are You Sign and Ontop Signs. Through You Sign, the client hires a worker directly and pays their compensation through Ontop. In this model, Ontop acts as a payment agent. On the other hand, the Ontop Signs model entails an outsourcing relationship where Ontop hires a worker to perform a service for the client's benefit. 
+To enable international payments, Ontop offers contractors a digital wallet (“Ontop Wallet”) where they receive their compensation in USD for the services rendered. Ontop holds the workers’ funds in a Client Money Account (“CMA”) with JP Morgan, which is divided into several sublayers, corresponding each one to each active worker.
+Additionally, Ontop offers the Ontop Card. The Ontop Card is a branded prepaid card that will be issued by Servitebca, both as a physical and electronic card, available to users. This card allows users to perform transactions and access services by utilizing the funds from their personal e-money account, which is also managed by Servitebca. The card is internationally operable through the Visa network. Servitebca, officially recognized as Servitebca Perú, is a regulated financial institution under the Superintendency of Banks and Corporations (SBS) in Peru. In collaboration with NovoPayment, an API-based platform known for swiftly delivering digital banking, payment, and card solutions, Servitebca has partnered with Visa. This partnership enables the international issuance of Visa Prepaid cards for Ontop users, facilitating cross-border transactions. Nevertheless it is important to observe the restrictions imposed by Visa, under the Visa Waiver Waiver Letter - NovoPayment OnTop Peru Final.pdf
+
+
+UNITED STATES
+
+MONEY TRANSMISSION AND STORED VALUE 
+Introduction
+
+This memorandum analyzes the regulatory landscape for Ontop's You Sign model and Ontop Wallet, both part of Ontop's global payroll solution platform. Given Ontop's operations involving U.S. clients and contractors, compliance with federal and state money transmission laws is essential. The memorandum examines these laws, focusing on FinCEN regulations under the Bank Secrecy Act (BSA) and specific state laws, especially Florida's money transmission regulations. It also explores the potential applicability of the Agent of the Payee exemption and adherence to the BSA and FATF Travel Rules.
+The analysis covers federal requirements for money transmission, including registration, Anti-Money Laundering (AML) obligations, and customer identification and reporting. It also reviews state-level regulations, emphasizing licensing and compliance for Ontop's operations in Florida. Lastly, it addresses the impact of the Agent of the Payee exemption and the necessity for compliance with federal regulations despite any state-level exemptions.
+Since Ontop engages with US clients and contractors, the State’s money transmission laws apply under the You Sign model and the Ontop Wallet.  This memorandum analyzes Florida’s money transmission regulations and general guidelines enacted by the Florida Office of Financial Regulation through enforcement actions and declaratory statements.
+Client Money Account (CMA)
+Ontop has established a Client Money Account (CMA) with JP Morgan Chase Bank (JP Morgan) to safeguard the interests of third parties who may claim beneficial ownership of deposits within any Client Money Account. In managing the CMA, Ontop is obligated to segregate these funds from its own assets, ensuring that they remain separate and distinct from any other funds in accounts that the Customer maintains with the Bank. The primary purpose of the CMA is to keep Contractor funds separate from Ontop’s assets, and all deposits into the CMA are made with this intention.The CMA reflects the 1:1 ratio with the Ontop Wallet, a digital wallet where users may  receive their compensations there. Users may store the funds in Ontop Wallet, or transfer their personal or third party accounts.  According to the CMA Agreement between Ontop and JP Morgan, Ontop is permitted to commingle all the beneficiary funds, including workers and clients, as applicable. Furthermore, Section 5.5 of the Ontop Worker Wallet - Terms of Service authorizes Ontop to commingle these funds, as agreed by the Contractors.
+
+For the Benefit Of (FBO) Account
+A For Benefit Of account is a type of custodial account. It is a pooled account that allows a company to manage funds on behalf of, or "for the benefit of," one or more of their users without assuming legal ownership of that account. So an FBO account allows a company to manage funds on behalf of—or for the benefit of—one or more of their users, without assuming legal ownership of the account. Two key potential benefits of an FBO are sub-accounts with FDIC insurance and regulatory cover. 
+Sub-accounts can be opened for individual users inside of an FBO, providing them a unique account and routing number. This is commonly used by neobanks for provisioning individual user accounts.  But in most cases there is a Federal Deposit Insurance Corporation (FDIC insurance)1 up to $250,000 on each virtual account. This means that the FDIC insurance coverage limit is measured per depositor, per bank, per account ownership category.2
+Arturo, from Akerman, one of Ontop’s regulatory outside counsel, points out another possible workaround that is increasingly used by nonbanks and fintechs seeking to avoid having to obtain and maintain money transmission licenses.3 He mentions that one potential workaround is to pursue an FBO account structure. Under such a structure, a nonbank partners with a bank and the bank establishes an account (or individual accounts) for the benefit of the nonbank's customers. The nonbank does not have any control or ownership of funds in this account.
+An FBO account offers regulatory coverage, helping companies avoid the cumbersome process of becoming money transmitters. Instead, they can attribute ownership of the account to the bank’s EIN, or their tax ID, to avoid these regulations. Banks are de facto money transmitters, so they don’t have to worry about registering for a Money Transmitter License (MTL). 
+This saves businesses the trouble of getting a Money Services Business (MSB) license, a time-consuming process that varies from state to state. For startups in particular, an FBO account is a helpful tool for managing payment operations without worrying about compliance overhang. That said, banks evaluate these arrangements based on case by case.4
+By using a properly constructed FBO account arrangement with a regulated bank, a business can avoid the need to individually register and obtain licenses as a money transmitter. That is because the bank already has the necessary regulatory compliance structure; banks are exempt from the need to separately register and obtain MTLs.
+Several states have expressly approved of FBO structures. The California regulator recently held that a fintech that acts as agent of the bank where funds are held in an FBO account does not need to obtain a license.5 The Massachusetts and Florida regulators similarly concluded no license was necessary when funds "never appear on [the company]'s balance sheet."6 Arturo notes, however, that the Texas Department of Banking ("DOB") issued an opinion that cast doubt on the FBO account model in a consent order with limited public facts or analysis.7 Arrturo previously contacted the DOB about this order and staff informally confirmed DOB may require licensure for FBO account structures where the nonbank entity maintains some form of control over the account. However, staff said it would view a structure differently where each customer had his or her own account as opposed to an omnibus account. Finally, Arturo stated that he has not located guidance in the remaining states, but are aware that many companies offer FBO account-based products without licensure in those states.
+
+CMA and FBO Account 
+However, the Ontop CMA account opened with JP Morgan cannot be considered an FBO account, and therefore, does not avoid Ontop’s necessity to apply for MTL. As explained above, an FBO account allows a company to manage funds on behalf of, or "for the benefit of," one or more of their users without assuming legal ownership of that account, and under the CMA account, Ontop is the controller of the account.
+Ownership of an FBO can either be attributed to the bank’s EIN (tax ID) or the name of the company. If the FBO is in the bank’s EIN, this structure can be helpful for businesses seeking to avoid certain kinds of regulatory categories, for instance, the possibility of the business being directly regulated as a money transmitter.
+A properly constructed FBO under a bank’s EIN removes the business from having dominion or control over the user’s funds. Thus, the business would not be subject to separate regulation as a money transmitter in its own right and would be able to rely on the bank’s regulatory exemption. Notwithstanding the above, the Ontop CMA account is attributed to the name of the company, and not to JP Morgan’s EIN. Therefore, the CMA account is not considered an FBO account that free Ontop to MTL requirement.8
+
+Federal Law Overview
+
+Under federal law, money transmission is primarily regulated by the Financial Crimes Enforcement Network (FinCEN), a U.S. Department of the Treasury bureau. Its mission is to safeguard the financial system from illicit use, combat money laundering, and promote national security through the collection, analysis, and dissemination of financial intelligence and strategic use of financial authorities. According to FinCEN regulations, money transmission is defined under the Bank Secrecy Act (BSA).
+Money Services Businesses (MSBs)
+Money Services Businesses (MSBs) are defined by FinCEN to include a variety of financial service providers, such as:
+? Currency dealers or exchangers.
+? Check cashers.
+? Issuers or sellers of traveler's checks, money orders, or stored value.
+? Providers of prepaid access.
+? Money transmitters.
+? Certain virtual currency exchanges and administrators.9
+MSBs are subject to specific Anti-Money Laundering (AML) requirements under the Bank Secrecy Act (BSA), which are enforced by FinCEN. These requirements are designed to detect and prevent money laundering and other financial crimes. 31 CFR 1022.380
+MSBs must register with FinCEN within 180 days of starting operations. Registration needs to be renewed every two years.31 U.S.C. 5330(a); 31 CFR 1022.380(b)(3)
+Definition of Money Transmission (Federal Level)
+According to 31 CFR § 1010.100(ff)(5), a "money transmitter" is a person that provides money transmission services. Money transmission services include the acceptance of currency, funds, or other value that substitutes for currency from one person and the transmission of currency, funds, or other value that substitutes for currency to another location or person by any means.
+A "person" is an individual, a corporation, a partnership, a trust or estate, a joint stock company, an association, a syndicate, joint venture, or other unincorporated organization or group, an Indian Tribe (as that term is defined in the Indian Gaming Regulatory Act), and all entities cognizable as legal personalities. 31 CFR 1010.100(mm) (formerly 31 CFR 103.11 (z)).10
+Key activities considered money transmission under federal law include:
+1. Funds Transfer: Sending or receiving funds on behalf of others.
+2. Payment Services: Processing payments for goods or services.
+3. Currency Exchange: Exchanging currency or other forms of value.
+4. Stored Value: Issuing, redeeming, or acting as an intermediary in transferring stored value, such as prepaid cards or digital currencies.
+
+AML Requirements for MSBs
+AML Program
+? MSBs are required to develop, implement, and maintain an effective AML program tailored to their specific risks. The AML program must include:
+? Internal Policies, Procedures, and Controls: To ensure compliance with AML obligations and manage risks.
+? Designation of a Compliance Officer: Responsible for overseeing the AML program.
+? Ongoing Employee Training: To ensure staff are knowledgeable about AML laws and company policies.
+? Independent Review: Regular testing of the AML program to ensure its effectiveness.
+Customer Identification Program (CIP):
+? MSBs must establish a CIP to verify the identities of their customers. This typically involves collecting identifying information and verifying it through documentary or non-documentary methods.
+Suspicious Activity Reporting (SAR):
+? MSBs must file Suspicious Activity Reports (SARs) with FinCEN for any transactions that appear suspicious or indicate possible money laundering or other illegal activity. SARs must be filed within 30 days of detecting the suspicious activity.
+ Currency Transaction Reporting (CTR):
+? MSBs are required to file Currency Transaction Reports (CTRs) for transactions involving more than $10,000 in cash in a single day. This includes aggregating multiple transactions by or on behalf of the same person.
+Record Keeping:
+? MSBs must maintain detailed records of transactions, including those involving the sale of monetary instruments for cash between $3,000 and $10,000. Records must be kept for at least five years.
+BSA Travel Rule
+The BSA Travel Rule, established under the Bank Secrecy Act (BSA) and enforced by the Financial Crimes Enforcement Network (FinCEN), requires U.S. financial institutions to collect, retain, and transmit certain information for transmittals of funds. This rule is designed to help detect and prevent money laundering, terrorist financing, and other financial crimes by ensuring transparency in financial transactions.
+ The Travel Rule helps in tracing the flow of funds and identifying potentially illicit activities. By maintaining detailed records of transactions, financial institutions can aid law enforcement agencies in their investigations of money laundering and terrorist financing. 
+Threshold:
+? Applies to transmittals of funds equal to or greater than $3,000.
+Information to be Collected and Transmitted:
+? Originator Information:
+? Name
+? Address
+? Account number (if applicable)
+? Identity of the originator’s financial institution
+? Amount of the transmittal order
+? Beneficiary Information:
+? Name
+? Address
+? Account number (if applicable)
+? Identity of the beneficiary’s financial institution
+Transmission of Information:
+? The required information must "travel" with the transmittal order through the payment chain, meaning it must be included in the payment message sent from the originator’s financial institution to the beneficiary’s financial institution.
+Record Keeping:
+? Financial institutions must maintain records of the collected information for at least five years. This ensures that the information is available for regulatory review and investigation if necessary.
+Applicability:
+? The rule applies to various types of financial institutions, including banks, credit unions, and money services businesses (MSBs). It also extends to virtual asset service providers (VASPs) that conduct transactions involving virtual currencies.
+The BSA Travel Rule is a critical component of the U.S. regulatory framework for combating money laundering and terrorist financing. By requiring financial institutions to collect, retain, and transmit detailed information about transmittals of funds, the rule enhances transparency and aids in the detection and prevention of financial crimes.
+
+FATF Travel Rule
+The Financial Action Task Force (FATF) is an intergovernmental body that sets international standards to combat money laundering and terrorist financing. The FATF's "Travel Rule," formally known as Recommendation 16, covers measures to combat money laundering and terrorism financing (ML/TF), and is a key measure aimed at ensuring transparency in financial transactions, including those involving virtual assets.
+The Travel Rule requires that financial institutions obtain, hold, and transmit information about the originators and beneficiaries of wire transfers and other forms of payments. This information must travel with the transaction through the payment chain, enabling authorities to detect and prevent illicit activities.
+Key Requirements of the FATF Travel Rule
+1. Information Collection: Financial institutions and VASPs must collect and verify information about the originator and beneficiary of each transaction. This includes:
+? The name of the originator.
+? The originator's account number (or a unique transaction reference number).
+? The originator's address, or national identity number, or customer identification number, or date and place of birth.
+? The name of the beneficiary.
+? The beneficiary's account number (or a unique transaction reference number).
+2. Transmission of Information: The collected information must be transmitted with the transaction to the beneficiary institution or VASP.
+3. Record Keeping: Institutions must maintain records of the collected and transmitted information for a minimum period (typically five years).
+4. Screening and Monitoring: Financial institutions and VASPs must screen transactions against relevant sanctions lists and monitor transactions for suspicious activities.
+Virtual Asset Service Providers (VASPs)
+VASPs include entities that provide services related to virtual assets, such as:
+? Exchange between virtual assets and fiat currencies
+? Exchange between one or more forms of virtual assets 
+? Transfer of virtual assets
+? Safekeeping and/or administration of virtual assets or instruments enabling control over virtual assets
+? Participation in and provision of financial services related to an issuer’s offer and/or sale of a virtual asset 
+Under certain conditions, decentralized services (DeFi) and other P2P platforms may also be considered VASPs and are therefore obliged to comply with the FATF Travel Rule.
+FATF v. BSA Travel Rule
+11
+
+State Law Overview
+
+State laws vary significantly, but many states follow similar frameworks to the federal definition. Most states require money transmitters to be licensed and comply with state-specific regulations.
+Definition of Money Transmission (State Level)
+While specific definitions vary, common elements across many states include:
+1. Transmission of Money: Engaging in the business of receiving money for transmission or transmitting money within the U.S. or to locations abroad.
+2. Payment Instruments: Issuing or selling payment instruments such as checks, money orders, or stored value cards.
+3. Stored Value: Dealing with stored value products, including issuing or redeeming prepaid cards and digital wallets.
+
+Applicability of Money Transmission Statutes in the US
+
+As enforced by the Financial Crimes Enforcement Network (FinCEN) under the Bank Secrecy Act (BSA) and various state regulations, U.S. money transmission laws apply under specific conditions related to the geographic location of the sender, recipient, and the money transmission service provider.
+Scenarios
+1. Sender and Recipient Both Outside the U.S.
+o If a money transmitter facilitates a transaction where both the sender and the recipient are located outside the United States, U.S. money transmission laws do not apply. 
+2. Sender Outside the U.S. and Recipient in the U.S.
+o If the recipient is in the U.S., U.S. money transmission laws apply to the transaction, regardless of the sender’s location. This is because the transaction involves the transfer of funds into the United States, making it subject to federal and state regulations to ensure consumer protection.
+3. Sender in the U.S. and Recipient Outside the U.S.
+o When the sender is in the U.S. and the recipient is outside the U.S., U.S. money transmission laws are applicable. This scenario involves the transfer of funds from within the U.S. to an international destination, triggering regulatory requirements for the money transmitter. 
+4. Sender and Recipient Both in the U.S.
+o If both the sender and recipient are within the United States, U.S. money transmission laws fully apply. 
+
+In all four scenarios, the transaction must comply with all relevant federal and state regulations, including licensing, registration, and anti-money laundering (AML) obligations.
+
+Ontop’s Products Encompassing Money Transmission in the US
+
+1. You Sign
+o Function: Clients hire workers directly and pay their compensation through the Ontop Platform.
+o Ontop’s Role: Acts as a payment agent, facilitating the payment from clients to workers.
+2. Ontop Wallet
+o Function: Provides contractors with a digital wallet to receive their compensation in USD for services rendered.
+o Fund Management: Ontop holds workers’ funds in a Client Money Account (CMA) with JP Morgan, divided into subaccounts corresponding to each active worker.
+For enhanced visibility, Ontop offers services including Ontop Signs, Contractor Pro, and Employer of Record (EoR). In Ontop Signs, Ontop acts as a subcontractor for companies, hiring independent contractors to provide services either to Ontop or the client companies. Similarly, Contractor Pro involves a tri-party agreement where the client pays Ontop for services provided by a contractor on behalf of Ontop. In the Employer of Record (EoR) model, Ontop or its partners hire and register employees in their local jurisdictions according to applicable labor laws and regulations. Importantly, these business models do not involve Ontop in money transmission activities. Nevertheless, Ontop may require the MTL if Workers in the U.S. receive funds in the Ontop Wallet.
+Segregation of Funds
+
+Regulatory Issue
+Contractor Pro payments as well as Ontop Signs payments belong to Ontop and therefore should be received in Ontop’s operational and/or savings account. It should not be received in the CMA. CMA is for third-party beneficiaries (Clients, Contractors, and employees), and the funds should not be commingled with Ontop’s funds. On the other hand, funds received from You Sign Clients, the funds belong to the payee, Workers, and therefore, it should be received in the CMA. Commingling Workers funds with Ontop funds is a violation of the money transmission laws (560.208 (4)12. See below, in Section Florida Case Law and OFR Declaratory Statements and Enforcement Actions, the enforcement actions from Florida OFR regarding the segregation of funds. 
+Contractual Issue with JPMorgan
+Additionally, there  is a potential breach of the CMA agreement and JPMorgan’s Terms of Service (TOS). According to the CMA agreement, Ontop's operational funds should be kept separate from those of third-party beneficiaries, which is the intended scope of the agreement.
+Bankruptcy Scenario
+Moreover, in the event of Ontop's bankruptcy, if Ontop’s and workers’ funds are commingled, all the funds would likely become part of the bankruptcy estate. Simple subledger segregation may not suffice in bankruptcy scenarios, as seen in the FTX case. Consequently, workers would be treated as unsecured creditors and would need to validate their claims during the bankruptcy proceedings, facing a high risk of loss.
+Please refer to the document: Contingency Q&A
+
+Applicability of U.S. Money Transmission Laws
+
+You Sign
+
+Federal Law
+? Money Transmission Services: Under federal law (31 CFR § 1010.100(ff)(5)), money transmission includes accepting and transmitting funds or value that substitutes for currency from one person to another. As Ontop acts as a payment agent, accepting payments from clients and transmitting them to workers, this activity likely qualifies as money transmission.
+? Registration Requirement: Ontop would need to register with FinCEN as a Money Services Business (MSB) and comply with applicable AML requirements.
+State Law
+? Licensing Requirements: State laws vary, but most states require money transmitters to be licensed. Ontop would need to obtain money transmission licenses in each state where it conducts business where clients or workers are located. The money transmission regulations encompass not only the transmission of funds, but also the stored value of funds. Ontop Wallet, could be considered a stored value instrument. Therefore, Ontop would also need to obtain money transmission licenses in each state where Ontop users use or have Ontop Wallet.
+You Sign in the U.S. 
+As of February 28,2025, Ontop decided to surrender the MTL in Florida and it will not renew the license that expires in April, 2025. Therefore, Ontop will migrate all the You Sign agreements with Clients with principal place of business in the U.S. and/or Workers located in the U.S. to either Contractor Pro or Ontop Signs model. Nevertheless, remains important in the event Ontop decides to offer the services under such exemptions.
+
+Agent of the Payee Exemption
+
+The "Agent of the Payee" exemption allows businesses that act as an intermediary or agent for a payee to be exempt from money transmission licensing requirements. This exemption is crucial for companies involved in processing payments on behalf of others, such as Ontop, under the You Sign model, ensuring they do not need to secure separate money transmission licenses in each state where they operate.
+1. Agent: A representative on behalf of another person, company, or entity in third-party dealings. The agent is responsible for collecting and processing payments for whomever they represent.
+2. Payee (recipient): The person providing the goods and services. This person is owed payment by the payor. The payee does not provide any money transmission services.
+3. Payor (sender): The recipient of the goods and services. This person owes payment to the payee for those goods and services.
+Agents of the payee can act as money transmitters—moving money on behalf of a provider of goods and services—without having to actually register as money transmitters due to an exemption in FinCEN’s money transmission laws. This exemption, however, is also subject to state regulations, and the exemption does not apply in every state. Moreover, the agent of the payee is an exemption only for the transmission of funds, but it does not encompass the stored value. Therefore, even though Ontop would be exempt to obtain a money transmitter license in the agent of the payee states, Ontop would (i) still need to apply for a money transmitter license if Ontop offers the Ontop Wallet to residents of such states; or (ii) refrain to offer the Ontop Wallet to those residents.
+
+Key Requirements of the Exemption
+To qualify for the Agent of the Payee exemption, businesses must typically meet certain criteria, which can vary by state. Common requirements include:
+1. Written Authorization by Payee: The business (agent) must have a written agreement with the payee expressly authorizing the agent to accept payments on the payee's behalf. This agreement must clearly outline the agent's authority and responsibilities.
+2. Payment Finality: Payment to the agent must be considered equivalent to payment to the payee. This means that once the agent receives the payment, the payer's obligation to the payee is discharged, and the payee is deemed to have received the payment. There can be no risk of loss to the payor if the transmitter fails to remit the funds.
+3. No Greater Risk: In delivering funds to the agent, there must be no greater risks than if the funds were delivered directly to the payee
+4. Receipt: 2. The agent of the payee must give customers a receipt that clearly indicates that payment to the agent is deemed payment to the payee.
+5. Compliance with State Regulations: While the core principles of the exemption are similar across states, specific regulatory requirements can vary. Businesses must ensure they comply with the particular rules and guidelines of each state in which they operate.
+6. Payment for goods or services: Some states explicitly state that the payment is for goods or services other than money transmission that has been provided or to be provided by the payee.
+There is no predetermination required for the applicability of the agent of the payee exemption, but agents of the payee must maintain sufficient documentation to demonstrate satisfaction of such criteria at all times. 
+Though it can apply to an individual, the agent of the payee exemption most often applies to companies that handle payments on behalf of a provider of goods and services, such as Ontop. 
+With respect to Ontop services and requirements, Ontop requires every You Sign contractor must sign the Payment Agent Term where the contractor accepts Ontop to act as their agent of the payee and receive funds on their behalf. Similarly, the Client also accepts a consent where states that Ontop will act as Agent of the worker, the payee. Moreover, similar languages are included in the Client Terms of Services and Workers Terms of Services.
+Regarding the payment finality, the payment received by the Worker is always associated with the services that they provide to the clients. The clients do not bear any risk after Ontop receives the payment, and Ontop is obligated to transfer the payments to the workers. Therefore, Ontop would fulfill all the requirements required by states to act as an agent of the payee. 
+This exemption, however, is also subject to state regulations, and the exemption does not apply in every state. Florida, for example, does not accept the agent of the payee exemption.
+In addition, the Agent of the Payee exemption is only applicable to the money transmission. However, it does not apply for the store value. As described below store value is a currency or monetary value represented in digital electronic format. Therefore, having a digital wallet to store the workers' funds is considered store value. So, Ontop would still need to apply for a money transmitter license even in the states that accept the Agent of the Payee exemption if Ontop stores funds from workers located in such states. 
+Similarly, the Agent of the Payee exemption does not exempt Ontop from compliance with the FAFT Travel Rule and VASPs. Ontop must comply with federal regulations, ensuring that required transactional information accompanies each payment and maintaining robust compliance practices to detect and prevent financial crimes. The exemption primarily affects state-level licensing requirements and does not negate federal obligations. So, even if a business is exempt from money transmission licensing under the Agent of the Payee exemption at the state level, it is still required to comply with federal regulations, including the Travel Rule. 
+Thus, businesses operating under the Agent of the Payee exemption, such as Ontop, must still ensure that all required information mandated by the Travel Rule is included with transmittals of funds. This includes maintaining accurate records and ensuring the information travels with the payment through the financial system, and therefore, adhere to FinCEN's reporting requirements, including the reporting of suspicious activities and large transactions. 
+
+Agent of the Payee States
+
+Winston & Strawn LLP, in October 2023, while providing services to Ontop as outside counsel, provided a legal opinion that mapped out the states where the agent of the payee exemption is available as well as . 
+According to such legal opinion, the agent of the payee exemption is available in the following states:
+? Arizona
+? California
+? Georgia
+? Hawaii
+? Kentucky
+? Michigan
+? Minnesota
+? Nevada
+? New Hampshire
+? New York
+? North Carolina
+? North Dakota
+? Pennsylvania
+? Tennessee (STARTING 1/1/24)
+? Texas
+? Vermont
+? Virginia
+? Washington
+? West Virginia
+Note that the list of states that allow such exemption may change yearly. An example, if Tennessee that started allowing such exemption in the beginning of 2024. For more information regarding the list of states and the requirements, please access this document Ontop - Trust Company and Agent-of-Payee Exemption 50 State Survey_(19203672)_(2).DOCX
+
+Third-Party Transfers
+
+A third-party transfer refers to any transfer where the receiver is different from the sender. Under Ontop’s model, the Agent of the Payee does not cover third-party transfers. In this model, Ontop acts as a payment agent for the worker, and in payout third-party transfers (remittance services), Ontop serves as the payor's agent, representing the workers. To qualify for the agent of the payee exemption, Ontop would need to act as a payment agent receiving funds on behalf of the recipient, which in this case would be the third party.
+As a result, any third-party transfers to U.S. persons should be prohibited, as this could lead Ontop to engage in money transmission. It is important to note that the location of both the sender and receiver is crucial for money transmission analysis. If the sender is located outside the U.S. and transfers funds to their personal account or to a recipient also located outside the U.S., U.S. money transmitter laws do not apply, even if the account is held in the U.S.
+However, if an individual transfers funds from a personal account to their company’s account, the company is considered a third party—even if the sender owns the company—because the company is legally regarded as a separate entity. Therefore, the location of the company must be analyzed in such transfers.  
+
+Ontop Wallet / Stored of Value
+
+Federal Law
+? Stored Value: The Ontop Wallet provides digital wallets to contractors, which hold and transfer funds. This activity is considered money transmission under federal law as it involves storing and transmitting value (31 CFR § 1010.100(ff)(5)).
+o The concept of "store of value" in the context of money transmission refers to the issuance or handling of instruments that hold monetary value. This includes prepaid cards, electronic wallets, and digital currencies. Entities dealing with stored value must comply with federal and state regulations concerning registration, anti-money laundering (AML) requirements, and consumer protection laws.
+? Registration Requirement: Similar to You Sign, Ontop must register with FinCEN as an MSB and comply with federal AML regulations.
+State Law
+? Licensing Requirements: Holding and transmitting funds via digital wallets would require Ontop to obtain money transmission licenses in relevant states. Holding Funds in a Client Money Account (CMA) with JP Morgan
+? Specifically under Florida law, stored value means any currency or monetary value represented in digital electronic format regardless of whether is specially encrypted, and stored or capable of stage on electronic, media in such way to be retrievable and transferred electronically (560.103 [35])13.
+As stated before, the Agent of the Payee exemption is only applicable to the money transmission. It does not apply for the store value. Therefore, having a digital wallet to store the workers' funds is considered stored value, and Ontop may require money transmitter licenses for US persons who hold an Ontop Wallet.
+
+Worker Out-of-Wallet
+Given the rules regarding stored value, Ontop could potentially be engaging in money transmission activities in any state where a U.S. person holds an Ontop Wallet, regardless of whether they are associated with You Sign, Ontop Signs, ContractorPro, or EOR. Therefore, Ontop must avoid allowing any employee or independent contractor within the U.S. to hold an Ontop Wallet, with the exceptions being Montana—where there are no money transmission restrictions—and Florida, provided the worker is transferred to Ontop Payment and Credit Operations LLC, the entity that holds the Money Transmitter License (MTL) in Florida.
+Money transmission regulations in the U.S. do not apply to workers located outside the U.S. For these workers, the relevant legislation is that of the countries in which they reside. As an update, Ontop decided to surrender the MTL in Florida and it will not renew the license that expires in April, 2025. Therefore, Ontop will also not provide Ontop Wallet or Client Wallet (explained below) to US residents. 
+
+Client Wallet and Ontop Balance
+While the Client Wallet and Ontop Balance offer similar functionalities, they are designed with distinct purposes and goals.
+Client Wallet 
+The Client Wallet is a stored value account, similar to the Workers Wallet, but intended for Clients. Clients can top-up funds into a CMA, which will be reflected in their Client account on the Ontop platform. The funds in the Client Wallet are refundable, and Clients can withdraw them at any time, provided they cover any transaction fees. However, due to regulatory constraints, the Client Wallet can only be offered in Montana, where there are no money transmission laws, and in Florida, if the Client is migrated to the Licensed Entity. This feature is primarily designed for Clients under the You Sign model outside the U.S. to facilitate payments within Ontop's platform.
+Ontop Balance
+Ontop Balance, on the other hand, represents a Client’s prepayment for Ontop’s future services, with the funds considered Ontop's property once paid., unlike the Client Wallet, the funds in Ontop Balance are non-refundable since they are considered payment for future services. Therefore, Client’s cannot withdraw these funds, but they can apply the remaining balance toward Ontop’s services. This feature is primarily intended for Ontop Signs and ContractorPro Clients, and there are no location restrictions for its use.
+Client Wallet and Ontop BalanceSummary
+      Ontop Balance
+? Applicable Services: Available only for ContractorPro (Cpro) and Ontop Signs (OS).
+? Geographical Availability: No restrictions; available anywhere.
+? Account Type: Funds are prepayments made to an operational account or savings account.
+? Refund Policy: Prepayment is nonrefundable as the funds become property of Ontop.
+      Client Wallet
+? Applicable Services: Exclusive to You Sign (YS) model.
+? Geographical Availability: Available outside the US or in Florida, provided it is migrated to the LLC.
+? Account Type: Clients pre-fund (top-up) to the Client Money Account (CMA).
+? Refund Policy: Top-ups are refundable, provided transaction fees are paid, as the funds remain the client’s property.
+
+EFTA/Regulation E (“Reg E”)
+
+The Electronic Fund Transfer Act (EFTA) (15 U.S.C. § 1693 et seq.) is a federal law designed to protect consumers when using electronic payment methods, including debit cards, ATM transactions, direct deposits, and online transfers. It provides safeguards against fraud, errors, and unauthorized transactions in electronic banking. Regulation E (Reg E), issued by the Consumer Financial Protection Bureau (CFPB), implements the EFTA and establishes the rights, responsibilities, and liabilities of consumers and financial institutions involved in electronic fund transfers (EFTs).
+The purpose of EFTA and Reg E is to ensure consumers have rights when using electronic financial services. It establishes procedures for disputing errors in electronic transactions and limits consumer liability for unauthorized transactions if reported within specific timeframes. The regulation also requires financial institutions to ensure transparency by disclosing terms, fees, and consumer rights related to EFTs, as well as providing transaction records, including receipts and periodic statements.
+As a result, Ontop must comply with EFTA and Regulation E by disclosing all required terms, fees, and consumer rights related to EFTs and ensuring that receipts and periodic statements for electronic transfers are properly provided.
+Ultimately, Regulation E, under the EFTA, is a crucial consumer protection law that ensures fairness, transparency, and security in electronic financial transactions. It protects consumers from unauthorized transfers, establishes a clear dispute resolution framework, and holds financial institutions accountable for maintaining compliance and disclosure standards in electronic payments.
+Use of EFTA and Reg E under Ontop Business Model (including Ontop Wallet)
+Regulation E (Reg E) and the Electronic Fund Transfer Act (EFTA) generally apply to electronic fund transfers (EFTs) that debit or credit a consumer’s account through a financial institution. However, based on Ontop’s current business model, the applicability of Reg E and the EFTA appears to be limited.
+1. Limited Applicability to Ontop’s Business Model
+Ontop primarily provides Ontop Wallets to commercial Clients (i.e., businesses) for paying workers, rather than offering personal consumer accounts. Since Reg E applies only to consumer accounts used for personal, family, or household purposes, Ontop’s activities related to Clients should generally not fall under Reg E’s scope.
+Additionally, in order to mitigate Ontop’s regulatory risks of unlicensed money transmission, Ontop decided not to provide Ontop Wallet to the U.S.-based workers nor act as a remittance or funds transfer service for them. Therefore, Ontop’s role is limited to settling payments to workers' external accounts, meaning it does not qualify as a financial institution under Reg E, and its transactions do not meet the definition of an electronic fund transfer (EFT) subject to these regulations.
+2. Remittance Transfer Rule – Minimal Impact
+A subpart of Reg E, the Remittance Transfer Rule (§§ 1005.30-1005.36), applies to cross-border remittance transfers initiated by U.S. consumers for personal purposes. Since Ontop’s current model does not support transactions where a U.S. worker (consumer) initiates a personal transfer to a foreign recipient, the Remittance Transfer Rule should not apply to Ontop’s operations. However, if Ontop were to change its business model and allow workers to initiate international transfers for personal use, compliance with these regulations might become necessary.
+3. Cancellation Rights & Dispute Resolution
+Reg E includes a 30-minute cancellation rule for remittance transfers, allowing consumers to cancel a transaction within 30 minutes of authorization if the funds have not yet been deposited into the recipient’s account. Since Ontop does not process consumer-initiated remittances from the U.S., this requirement does not currently impact its operations. However, if Ontop were to expand its services to include consumer remittances, it would need to establish a mechanism for processing cancellations and refunds within the required timeframe.
+Similarly, Reg E establishes error resolution procedures for EFTs, requiring financial institutions to investigate disputes within 10 business days. Since Ontop is not a financial institution under Reg E, and its transactions are not consumer EFTs, it does not have obligations under these rules.
+4. U.S. Worker Bank Account Restrictions
+Ontop’s practice of requiring U.S. workers to pre-register their bank account details before receiving payments does not appear to conflict with Reg E. While U.S. regulations may require financial institutions to honor cancellation requests for scheduled remittances, the restriction on workers changing bank accounts within five days before a scheduled payment does not raise compliance concerns under Reg E, as it primarily relates to operational procedures rather than regulatory obligations. However, Ontop may need to consider the practical implications of such a policy, particularly how it would handle scenarios where workers need to update incorrect or closed bank account details. For that, Ontop should provide a link or a disclaimer to Workers who are unable to change the bank account information within such five days, to contact customer support to change such information. If the payment has been processed in a wrong bank account information, Ontop is covered by its terms of service in Section 5.4  Requests for Worker Wallet Transfers of the Wallet Terms of Services[1].
+5. Disclosures & Compliance Considerations
+Ontop is generally not required to include Reg E or EFTA disclaimers in invoices or receipts unless the Remittance Transfer Rule applies to a specific transaction. Since Ontop does not currently conduct consumer remittances under Reg E, it is not required to provide disclosures mandated under the regulation. However, if Ontop were to expand its services, it would need to ensure compliance with disclosure requirements outlined in § 1005.31(b)(2).
+Conclusion: Reg E’s Minimal Impact on Ontop
+Overall, Regulation E and the EFTA do not significantly impact Ontop’s current business model, as its services primarily involve commercial transactions rather than consumer EFTs. Since Ontop does not provide consumer wallets, conduct personal remittance transfers, or hold accounts for U.S. workers, it is not subject to the core requirements of Reg E, including liability protections, cancellation rules, and disclosure requirements.
+However, if Ontop expands its services to include U.S. consumer accounts, personal remittances, or additional electronic transfer capabilities, Reg E compliance may become more relevant. For now, Ontop’s obligations under Reg E remain minimal.
+For more information, please refer to: ontop Mail - RegE analysis from A&O.pdf
+
+Multistate MSB Licensing Agreement Program
+
+The Multistate Money Services Businesses Licensing Agreement (MMLA) Program aims to create a more efficient money service business (MSB) licensing process among state regulators. State regulators recognized the pain points MSB companies were experiencing when seeking licensure in individual states, including different legal requirements, resources and turn times, procedural requirements and interpretations, and satisfying these similar requirements in each state. 
+The MMLA is a two-phase program, executed over three (3) steps,  that first reviews general license application information (Phase One) and then state-specific license application information (Phase Two). For ease of checking, please see the MMLA participating State Agency map below for ease of checking.
+14
+Consequences for failing to comply with the registration or agent list requirements
+In the memorandum provided to Ontop by Arturo from Akerman, he highlights the penalties Ontop could face for operating without a Money Transmitter License (MTL).15 Arturo stated that operation of a money transmission business without a license subjects the operator criminal and civil penalties under both federal and state law. Under federal law, engaging in unlicensed money transmission can lead to a fine and a penalty of up to five years in prison.16 State law penalties may vary on the state and the volume of unlicensed activity:
+? California. Unlicensed money transmission can be penalized up to $1,000 per violation.17 If a violation is knowing or intentional, the act is a felony.18
+? Delaware. Unlicensed money transmitters may face a fine for each violation of up to $500, 90 days imprisonment, or both.19
+? New York. Unlicensed money transmission is a Class A misdemeanor (maximum of one year imprisonment or three years probation and a fine of up to $1,000). Unlicensed transmission of $10,000 in a single transaction, $25,000 in 30 d ays, or $250,000 in a year is a class E felony (up to four years imprisonment, maximum fine of $5,000).20
+? Florida. Penalties vary based on the amount of currency or payment instruments transmitted in a one-year period. From $300 to $20,000 is a third degree felony (punishable by up to 5 years in prison, a $5000 fine, and 5 years of probation). Over $20,000 to $100,000 is a second degree felony (punishable by up to fifteen years in prison, fifteen years probation, and a $10,000 fine). $100,000 or more is a first degree felony (punishable by up to thirty years in prison, thirty years probation, and a $10,000 fine).21
+Since Ontop has secured a MTL in Florida, we provide a detailed analysis of the applicable Florida statutes and the enforcement practices of the Florida Office of Financial Regulation (OFR) below:
+
+Florida MT Statute’s Definitions
+
+1. “Affiliated party” means a control person, employee, foreign affiliate of a money services business, or a person who has a controlling interest in a money services business as provided in s. 560.127.
+2. “Control person” means, with respect to a money services business, any of the following: (a)?A person who holds the title of president, treasurer, chief executive officer, chief financial officer, chief operations officer, chief legal officer, or compliance officer for a money services business. (b)?A person who holds any of the officers, general partner, manager, or managing member positions named in the money services business’s governing documents. As used in this paragraph, the term “governing documents” includes bylaws, articles of incorporation or organization, partnership agreements, shareholder agreements, and management or operating agreements. (c)?A director of the money services business’s board of directors. (d)?A shareholder in whose name shares are registered in the records of a corporation for profit, whether incorporated under the laws of this state or organized under the laws of any other jurisdiction and existing in that legal form, who owns 25 percent or more of a class of the company’s equity securities. (e)?A general partner or a limited partner, as those terms are defined in s. 620.1102, who has a 25 percent or more transferable interest, as defined in s. 620.1102, of a limited partnership, limited liability limited partnership, foreign limited partnership, or foreign limited liability limited partnership, as those terms are defined in s. 620.1102. (f)?A member is a person who owns a membership interest in a limited liability company or a foreign limited liability company, as those terms are defined in s. 605.0102(36) and (26), respectively, that hold a 25 percent or more membership interest in such company. As used in this subsection, the term “membership interest” means a member’s right to receive distributions or other rights, such as voting rights or management rights, under the articles of organization. (g)?A natural person who indirectly owns 25 percent or more of the shares or stock interest, transferable interest as defined in s. 620.1102, or membership interest as defined in paragraph (f), of any legal entities referred to in paragraphs (d)-(f).
+3. “Currency” means the coin and paper money of the United States or of any other country which is designated as legal tender and which circulates and is customarily used and accepted as a medium of exchange in the country of issuance. Currency includes United States silver certificates, United States notes, and Federal Reserve notes. Currency also includes official foreign bank notes that are customarily used and accepted as a medium of exchange in a foreign country.
+4. “Electronic instrument” means a card, tangible object, or other forms of electronic payment used for the transmission, payment, or exchange of currency or monetary value, including a stored value card or device that contains a microprocessor chip, magnetic stripe, or other means for storing information; that is prefunded; and for which the value is decremented upon each use.
+5. “Foreign currency exchanger” means a person who exchanges, for compensation, the currency of the United States or a foreign government to the currency of another government.
+6. “Monetary value” means a medium of exchange other than virtual currency, regardless of whether it is redeemable in currency.
+7. “Money services business” means any person located in or doing business in this state, from this state, or into this state from locations outside this state or country who acts as a payment instrument seller, foreign currency exchanger, check casher, or money transmitter.
+8. “Money transmitter” means a corporation, limited liability company, limited liability partnership, or foreign entity qualified to do business in this state which receives currency, monetary value, a payment instrument, or virtual currency for the purpose of acting as an intermediary to transmit currency, monetary value, a payment instrument, or virtual currency from one person to another location or person by any means, including transmission by wire, facsimile, electronic transfer, courier, the Internet, or through bill payment services or other businesses that facilitate such transfer within this country, or to or from this country. The term includes only an intermediary that has the ability to unilaterally execute or indefinitely prevent a transaction.
+9. “Outstanding money transmission” means a money transmission to a designated recipient or a refund to a sender that has not been completed.
+10. “Outstanding payment instrument” means an unpaid payment instrument whose sale has been reported to a licensee.
+11. “Payment instrument” means a check, draft, warrant, money order, traveler's check, electronic instrument, or other instrument used for the transmission, exchange, or payment of currency or monetary value, regardless of whether it is negotiable. The term does not include an instrument that is redeemable by the issuer in merchandise or service, a credit card voucher, or a letter of credit.
+12. “Payment instrument seller” means a corporation, limited liability company, limited liability partnership, or foreign entity qualified to do business in this state that sells a payment instrument.
+13. “Stored value” means currency or monetary value represented in digital electronic format, regardless of whether it is specially encrypted and stored or capable of storage on electronic media in such a way as to be retrievable and transferred electronically.
+14. “Virtual currency” means a medium of exchange in electronic or digital format that is not currency. The term does not include a medium of exchange in electronic or digital format that is: (a)?Issued by or on behalf of a publisher and used solely within an online game, game platform, or family of games sold by the same publisher or offered on the same game platform; or (b)?Used exclusively as part of a consumer affinity or rewards program and can be applied solely as payment for purchases with the issuer or other designated merchants but cannot be converted into or redeemed for currency or another medium of exchange.
+
+Florida Case Law and OFR Declaratory Statements and Enforcement Actions
+
+Florida Case Law
+Money Transmission without an Intermediary (State v. Espinoza, 264 So.3d 1055, 2019)
+? “The statute's plain language clearly contains no third-party transmission requirement in order for an individual's conduct to fall under the “money transmitter” definition. As such, we decline to add any third party or “middleman” requirement to the money transmitter definition found in section 560.103(23).”
+? According to Florida’s Court of Appeals, transmitting monetary value from person “A” to person “A” falls under the definition of Money Transmission. Thus, a worker sending money to his personal account is considered Money Transmission. 
+? Florida’s courts are an exception since most states, including federal statutes, consider that money transmission requires sending monetary value from person “A” to person “B.” 
+OFR Enforcement Actions
+
+Violation of Permissible Investments 
+Summary:
+Wyre Payments Inc., under the management of Ioannis Giannaros, faced scrutiny from the Florida Office of Financial Regulation for not maintaining the required net worth and permissible investments as stipulated by Chapter 560, Florida Statutes. This investigation followed an examination of the business's records, leading to findings of non-compliance with financial regulations.
+Result:
+The company entered into a Stipulation and Consent Agreement, avoiding further litigation. As part of the settlement, Wyre Payments agreed to pay an administrative fine of $11,250 and committed to future compliance with the state's financial regulations as outlined in Chapter 560. This agreement, including the fine, was finalized on October 3, 2022, and forms part of the official record as a Final Order by the Office of Financial Regulation.
+Non-Compliance with Reporting Changes in Corporate Officers 
+
+Summary:
+Bitstamp USA, Inc. violated Florida's money transmitter regulations for failing to report changes in its corporate officers within the required timeframe. During a routine examination, the Florida Office of Financial Regulation discovered that Bitstamp had not promptly reported the addition and removal of several officers, a requirement under the state’s financial regulatory framework.
+Result:
+The company acknowledged the oversight and opted not to contest the findings or the conclusion of the law presented by the Office. Consequently, Bitstamp agreed to settle the matter by paying an administrative fine. The Final Order mandated Bitstamp USA, Inc. to pay a fine of $1,750, which was determined based on the regulatory guidelines for such violations. 
+
+Unlicensed Money Transmission 
+
+Summary:
+Garda CL Southeast, Inc. engaged in money transmission activities without proper licensure under Florida's Chapter 560 statutes. An examination revealed that as an armored car service, Garda Southeast had been transmitting currency and payment instruments without being registered as a money services business. This activity occurred from August 18, 2008, through June 6, 2017, during which Garda Southeast cooperated with regulatory officials to address the oversight.
+Result:
+Garda Southeast entered into a Stipulation and Consent Agreement with the Florida Office of Financial Regulation to resolve the issue without litigation. Under the terms of this agreement, Garda Southeast agreed to pay an administrative fine of $200,000 and committed to future compliance with Chapter 560 regulations. The agreement also facilitated the expedited licensure of Garda Florida as a Part II money services business, cementing their commitment to regulatory compliance going forward. 
+
+Summary:
+Uphold HQ, Inc. was identified for conducting money transmission activities without proper licensure from June 17, 2015, through April 15, 2019. During the licensing application process in 2021, the company disclosed these activities, prompting an administrative response from the Florida Office of Financial Regulation. The issue was resolved without proceeding to a formal hearing.
+Result:
+In a Stipulation and Consent Agreement, Uphold HQ, Inc. agreed to several terms to resolve the matter, including a commitment to future compliance with Chapter 560 of the Florida Statutes. The company was assessed and agreed to pay an administrative fine of $44,000. Additionally, the agreement facilitated the approval of Uphold HQ's application for licensure as a money services business, pending no further adverse findings. The Final Order incorporating these terms was issued on May 26, 2021.
+Summary:
+Yuansfer, Inc., operating as Pockyt, engaged in unlicensed money transmission activities from June 30, 2019, to September 18, 2021. During the licensing application review in 2021, it was discovered that Pockyt had conducted these activities without the required license as mandated under chapter 560, Florida Statutes.
+Result:
+A Stipulation and Consent Agreement was reached between Pockyt and the Florida Office of Financial Regulation, resolving the licensure and disciplinary issues. Pockyt agreed to pay an administrative fine of $3,700 and ensure future compliance with all applicable statutes and regulations. This agreement facilitated the approval of Pockyt's application for a Part II money services business license, formalizing compliance and resolving the matter as stated in the Final Order dated December 19, 2022.
+
+Summary:
+Rapid Multiservice & Messenger Corp faced allegations of operating as an unlicensed money services business in Florida. Following a consumer complaint, an investigation for the period from January 1, 2019, to August 31, 2019, confirmed the company engaged in money transmitter activities without the necessary license.
+Result:
+A Stipulation and Consent Agreement was reached, wherein Rapid Multiservice & Messenger Corp agreed to resolve the matter without formal litigation. They consented to pay an administrative fine of $15,000, divided into two equal installments, and committed to cease all unlicensed activities and comply fully with Chapter 560, Florida Statutes, going forward. This resolution was formalized in a Final Order issued on April 28, 2023, by the Florida Office of Financial Regulation.
+
+Commingling of funds, Inaccuracies Bank Account Reports
+
+Summary:
+PayServices, Inc., and its CEO Lionel Danenberg faced significant regulatory scrutiny for multiple violations of Florida’s financial regulations. The case revolved around their failure to segregate customer funds from operating capital, improper management of FinCEN registration, and inaccuracies in reporting bank account changes. The administrative proceeding highlighted various aspects of financial mismanagement that conflicted with state and federal guidelines designed to safeguard consumer transactions and ensure the integrity of financial operations.
+Result:
+The Florida Office of Financial Regulation imposed a conclusive administrative fine of $10,000 on PayServices, Inc., and Lionel Danenberg. This penalty reflects the severity of the regulatory breaches, particularly the mishandling of customer funds and the failure to maintain accurate licensure information. 
+Compliance Failures in Anti-Money Laundering Training and Reporting 
+
+Summary:
+Intuit Payments Inc. faced regulatory issues due to failures in compliance with the state's financial regulations. Specifically, the company failed to submit required quarterly reports in the stipulated format for several periods in 2020 and did not effectively implement its anti-money laundering program, particularly in conducting timely training for its employees. These lapses led to an administrative action by the Florida Office of Financial Regulation.
+Result:
+The company reached a resolution through a Stipulation and Consent Agreement to avoid formal litigation. As part of the settlement, Intuit Payments Inc. agreed to pay an administrative fine of $5,800 and committed to future compliance with Chapter 560 of the Florida Statutes, ensuring adherence to anti-money laundering protocols and reporting requirements. This agreement was finalized with the Florida Office of Financial Regulation issuing a Final Order.
+
+Summary:
+Hourly Inc. faced regulatory action for failing to comply with required financial reporting standards and for lapses in conducting mandatory anti-money laundering (AML) training. The Florida Office of Financial Regulation identified that Hourly Inc. did not submit quarterly reports as stipulated and failed to properly implement its AML program, which includes timely training for relevant employees, during the specified period.
+Result:
+The case was resolved through a Stipulation and Consent Agreement, avoiding further administrative proceedings. Hourly Inc. agreed to adhere to all future compliance measures under Chapter 560 of the Florida Statutes and paid an administrative fine of $5,800 as part of the settlement terms. This resolution was formalized in a Final Order issued by the regulatory authority.
+
+Surety Bond Compliance Failure 
+
+Summary:
+Adventurous Entertainment LLC faced regulatory actions due to non-compliance with surety bond requirements. The company, a licensed money services business, failed twice to timely submit an increased bond or supplemental surety bond rider as required under Florida statutes. This was identified during an examination of the company's compliance with financial regulations.
+Result:
+The Florida Office of Financial Regulation finalized the case by approving a Stipulation and Consent Agreement, which included a settlement of the issues. Adventurous Entertainment LLC agreed to pay an administrative fine of $1,500 and committed to full compliance with all stipulated regulatory requirements moving forward. 
+
+Non-Compliance Reporting 
+
+Summary: 
+Maxitransfers LLC, a licensed money services business in Florida, faced scrutiny from the Florida Office of Financial Regulation for failing to accurately report its money transmission volumes and changes in banking and vendor information. These failures occurred during a regulatory examination of operations for the period from October 1, 2017, to September 30, 2019.
+Result:
+The company reached a Stipulation and Consent Agreement with the regulatory body, acknowledging the findings without admitting fault. Maxitransfers LLC agreed to future compliance with all applicable statutes and regulations and was fined $16,875. This settlement was formalized in a Final Order issued on April 19, 2023, ensuring that Maxitransfers LLC would adhere to stricter compliance measures moving forward.
+
+Summary:
+Payoneer Inc. faced regulatory action for failing to report changes in its banking information and ownership within the required timeframe. These infractions occurred during the period from January 1, 2019, to June 30, 2021, and were identified in an examination by the Florida Office of Financial Regulation.
+Result:
+A Stipulation and Consent Agreement was reached between Payoneer Inc. and the regulatory body. As part of the settlement, Payoneer Inc. agreed to pay an administrative fine of $5,000 and committed to future compliance with all applicable regulations under chapter 560, Florida Statutes. This agreement and the accompanying Final Order, issued on April 19, 2023, resolved the matter without further litigation.
+
+Summary:
+Sabores Latinos Company Inc., also known as Indiantown Services, along with Carlos Gallego, faced penalties for failing to report significant administrative changes within the required timeframe. The company was found non-compliant with Chapter 560, Florida Statutes, which mandates timely updates on changes in control persons and company information to the Office of Financial Regulation.
+Result:
+Respondents opted to waive their right to a hearing and agreed to the imposition of penalties as set forth in the administrative complaint. Consequently, Sabores Latinos Company Inc. and Carlos Gallego were ordered to pay an administrative fine of $2,000. This resolution was formalized in a Final Order issued on August 2, 2023, ensuring compliance with regulatory requirements moving forward.
+Summary:
+Bitstamp USA, Inc. was found in violation of Florida's money transmitter regulations for failing to report changes in its corporate officers within the required timeframe. The Florida Office of Financial Regulation discovered during a routine examination that Bitstamp had not timely reported the addition and removal of several officers, a requirement under the state’s financial regulatory framework.
+Result:
+The company acknowledged the oversight and opted not to contest the findings or the conclusion of law presented by the Office. Consequently, Bitstamp agreed to settle the matter by paying an administrative fine. The Final Order mandated Bitstamp USA, Inc. to pay a fine of $1,750, which was determined based on the regulatory guidelines for such violations. This fine was to be paid within thirty days of the order’s issuance.
+
+Summary:
+256H LLC, led by CEO Alexander Voronovich, faced regulatory action due to several operational and financial compliance issues. The Florida Office of Financial Regulation identified failures including not disclosing operational locations, late filing of annual financial audit reports, and not maintaining the required net worth. These findings were based on an examination for the fiscal years 2019 and 2020.
+Result:
+To resolve these regulatory breaches, 256H LLC and Alexander Voronovich entered into a stipulation and consent agreement with the Office. They committed to future compliance with all applicable statutes and rules and agreed to pay an administrative fine of $14,500, to be paid in two installments. This settlement was formalized in a final order issued on April 15, 2024, outlining the terms of compliance and penalties to prevent future violations.
+
+Summary:
+Fasterpay Inc, under the leadership of Onur Gunday, faced scrutiny from the Florida Office of Financial Regulation for several compliance issues. These included failing to deposit customer assets in a federally insured financial institution, not timely reporting changes in bank account information and officer changes on their license application. These failures highlighted significant lapses in adhering to the mandated financial regulations.
+Result:
+To address these issues, Fasterpay Inc and Onur Gunday entered into a stipulation and consent agreement with the regulatory body. As part of the settlement, they agreed to adhere to future compliance requirements and to pay an administrative fine of $6,500. This agreement aims to rectify the shortcomings in their operational procedures and ensure adherence to regulatory standards moving forward. The final order confirming this agreement was issued on April 12, 2024.
+
+Erroneous Clients ACH Debit 
+
+Summary:
+ACI Payments, Inc. and its parent company, ACI Worldwide Corp., were involved in a significant multistate settlement with various U.S. states due to compliance failures related to their money transmission services. The issue stemmed from an incident where testing errors led to erroneous ACH transactions totaling approximately $2.39 billion affecting over 478,000 customer accounts. This incident exposed significant weaknesses in ACI's privacy and data security procedures, leading to this comprehensive settlement.
+Result:
+The settlement resulted in ACI Payments agreeing to a series of corrective measures to enhance their operational and IT systems to prevent future failures. This includes improvements to their enterprise risk management, internal controls, third-party risk management, and security frameworks. ACI Payments and ACI Worldwide Corp. will pay a total administrative penalty of $9,509,999.84, distributed among the participating states, and cover additional administrative costs amounting to $490,000.16 for states involved in the investigation and settlement process. This agreement was finalized on January 30, 2024, marking a significant step towards rectifying the regulatory concerns and enhancing consumer protection in their operations.
+
+Title: Administrative Fine for Late Financial Audit Report Submission by CRE Consulting Group Inc.
+
+Summary:
+CRE Consulting Group Inc. and its president, Courtney Morgan, faced administrative action by the Florida Office of Financial Regulation for failing to submit their annual financial audit report on time for the second instance. The violation pertains to the late submission of their 2021 financial audit report, which was due within 120 days of the fiscal year's end but was submitted late. This violation of chapter 560, Florida Statutes, particularly section 560.209(2), led to an administrative complaint.
+Result:
+The Florida Office of Financial Regulation issued a final order imposing a $1,000 administrative fine on CRE Consulting Group Inc. and Courtney Morgan for this repeated non-compliance. Additionally, due to a typographical error in their email response address, their appeal for a hearing was delayed, which the Office did not accept as a valid excuse for late filing, leading to a waiver of their right to an administrative proceeding. The final order was documented and issued on January 29, 2024.
+FinCen Registration Update Failure and Lack of Updated AML Program 
+Summary:
+Smart Payment Plan, LLC, and its President and Sole Owner, David Engelman, entered into a stipulation and consent agreement with the Florida Office of Financial Regulation due to multiple compliance failures identified during an examination of their business operations. Violations included failures in timely FinCEN registration renewal, updating ownership changes, implementing effective anti-money laundering procedures, and promptly reporting changes in financial information and regulatory actions against them.
+Result:
+The stipulation and consent agreement resolved the issues without formal litigation. Smart Payment Plan, LLC, and David Engelman agreed to pay an administrative fine of $8,500 and committed to future compliance with Chapter 560, Florida Statutes, and associated regulations. The agreement and the fine aim to ensure adherence to financial regulatory standards and mitigate any future violations. The final order incorporating the terms of the agreement was issued on March 20, 2024.
+Reporting Omission of Enforcement Actions by Other States
+
+Summary:
+BitPay, Inc. and its CEO, Stephen Vincent Pair, faced regulatory scrutiny from the Florida Office of Financial Regulation due to several compliance failures. The investigation covered the period from April 2020 to March 2022 and revealed lapses in timely reporting of new bank accounts, changes to registered agents, regulatory actions by other states, and appointment of officers. Additionally, the company was found to have failed in submitting required quarterly reports and maintaining an adequate anti-money laundering program.
+Result:
+To settle the violations, BitPay, Inc. and Stephen Vincent Pair entered into a stipulation and consent agreement, agreeing to future compliance with Chapter 560, Florida Statutes, and associated rules. They also consented to pay an administrative fine of $9,500. This agreement, aimed at rectifying the oversight and avoiding further litigation, was formalized in a final order issued on March 27, 2024.
+
+Commingling of Client’s Funds
+
+Summary:
+Cubamax Travel Inc., along with its key personnel Giraldo Acosta and Carlos Trujillo, faced regulatory action due to several compliance failures. Violations included improper management of customer property by failing to place customer assets in segregated accounts, inadequate anti-money laundering procedures, and failures in timely reporting the opening of new branches.
+Result:
+The company addressed these issues through a stipulation and consent agreement with the Florida Office of Financial Regulation, agreeing to future compliance with regulatory standards. As part of the settlement, Cubamax Travel Inc. consented to pay an administrative fine of $9,700. This settlement was formalized in a final order issued on April 1, 2024, concluding the matter without further litigation.
+
+AML Program Deficiencies
+
+Summary:
+Loomis International (US) LLC and its sole owner, Loomis Armored US, LLC, faced regulatory action due to several compliance failures. These included not maintaining an adequate anti-money laundering program, not providing sufficient training related to their BSA/AML responsibilities, and failing to report changes in officers, company name, and address within the required timeframe. Additionally, they failed to submit accurate quarterly reports as specified by regulatory rules.
+Result:
+The entities resolved these issues through a stipulation and consent agreement with the Florida Office of Financial Regulation. They committed to future compliance with Chapter 560, Florida Statutes, and related rules. As part of the settlement, they agreed to pay an administrative fine of $12,500. This agreement and the stipulated fine aim to ensure adherence to regulatory standards and mitigate any future violations. The final order, formalizing this agreement, was issued on April 5, 2024.
+
+Lack of AML External Reviewed Program
+
+Summary:
+Florida Currency Exchange Corp and its President, Lee Przywara, were found in violation of several anti-money laundering and reporting regulations. The company failed to conduct an independent review of its AML program, improperly maintained Currency Transaction Reports (CTRs) and Suspicious Activity Reports (SARs), and did not timely file CTRs with FinCEN. Additionally, there were lapses in reporting changes in officers and maintaining necessary documentation for CTRs and SARs.
+Result:
+To address these violations, Florida Currency Exchange Corp and Lee Przywara entered into a stipulation and consent agreement with the Florida Office of Financial Regulation. They agreed to future compliance with Chapter 560, Florida Statutes, and to pay an administrative fine of $8,000. This agreement and the associated fine aim to correct the identified deficiencies and prevent future violations. The final order was issued on April 11, 2024, concluding the matter.
+
+Summary:
+USFOREX Inc., operating as OFX Group Limited, along with its owner OZFOREX Limited, faced regulatory actions due to significant anti-money laundering (AML) compliance failures. The company did not perform required annual independent reviews, adequate training, or maintain necessary AML documentation. Additionally, they were cited for not reporting administrative changes and banking details in a timely manner, and for failing to report the addition of a new officer as required by Florida's financial regulations.
+Result:
+To resolve these violations, USFOREX Inc. entered into a stipulation and consent agreement with the Florida Office of Financial Regulation. They agreed to ensure future compliance with all relevant regulations and to pay an administrative fine of $6,500. This agreement, intended to prevent future violations, was confirmed through a final order issued on April 10, 2024, marking the conclusion of the regulatory action.
+
+Failure to Maintain Required Operational and Financial Records
+
+Summary:
+Central De Envios #1 Inc, led by President Ahmad Ahmad, encountered a comprehensive array of regulatory violations during a Florida Office of Financial Regulation examination covering the period from March 2019 to March 2021. The violations spanned several areas including failure to maintain proper customer files, inadequate currency transaction reporting, non-compliance with anti-money laundering regulations, and neglect in updating and maintaining required operational and financial records.
+Result:
+To resolve these issues, Central De Envios #1 Inc and Ahmad Ahmad entered into a stipulation and consent agreement. They agreed to a series of compliance measures and a financial penalty. The company is fined $26,600 and has also agreed to a 10-year bar from cashing corporate checks. This final order was issued on April 12, 2024, marking the conclusion of the administrative process and setting forth the conditions for future compliance under the threat of further regulatory action for non-compliance.
+
+OFR Declaratory Statements
+
+Licensure Requirement for Receiving Foreign Currency from Abroad and Exchanging to USD
+Summary:
+Texas G & S Investments, Inc. sought a declaratory statement to determine if its business model required a money services business license under Chapter 560, Florida Statutes. The company's business involves receiving U.S. dollars on behalf of sellers based in Mexico, exchanging these into Mexican pesos, and then transmitting the pesos to the sellers. They inquired whether this activity categorizes them as a money transmitter which would necessitate licensing.
+Result:
+The Florida Office of Financial Regulation determined that Texas G & S Investments, Inc. does indeed require licensure as a money transmitter. This conclusion is based on the company's activities of receiving monetary value for the purpose of transmitting it, which constitutes money transmission under Florida law. The company's revenue generation through currency exchange rates was seen as a form of compensation, thereby necessitating a license. This declaratory statement was formally documented in a Final Order issued on July 20, 2021.
+Sale of Cryptocurrency from Licensee’s Inventory and Custodial Cryptocurrency Wallet
+Summary:
+FORIS DAX, INC. filed a petition seeking a declaratory statement from the Florida Office of Financial Regulation concerning whether its business model required a money services business license under chapter 560, Florida Statutes. The company's model includes buying and selling cryptocurrencies, providing a custodial wallet for crypto storage, and a payment processing service for crypto transactions.
+Result:
+The Florida Office of Financial Regulation issued a declaratory statement with mixed outcomes:
+? Digital Asset Sales Service: FORIS DAX, INC. is required to obtain a money transmitter license to conduct direct online sales of cryptocurrencies from its inventory, as this activity is considered money transmission.
+? Custodial Wallet Service: This service does not fall under the definition of money transmission, and thus does not require a money transmitter license.
+? Payment Processing Service: The office could not make a determination on this service due to insufficient information provided in the petition regarding its specifics. Thus, no declaratory statement was issued for this activity.
+This decision reflects current interpretations following the State v. Espinoza case, which influenced the regulatory stance on activities involving monetary value without necessitating a third party.
+
+Open Loop Currency Wallet
+Summary:
+EVERI Payments, Inc. sought a declaratory statement from the Florida Office of Financial Regulation to determine if its proposed digital wallet for casino patrons constituted money transmission under Chapter 560, Florida Statutes. The wallet is designed to allow casino patrons to fund accounts electronically without handling cash, with the ability to transfer funds to and from external accounts.
+Result:
+The Florida Office of Financial Regulation declared that if EVERI Payments, Inc. engages in the activities described in their petition—specifically, receiving funds from casino patrons and transmitting them through digital wallets—it would be considered as engaging in money transmission.
+Licensing Exemption for Depository Institutions
+Summary:
+Custodia Bank, Inc. sought a declaratory statement from the Florida Office of Financial Regulation to determine if their business model, as a Wyoming Special Purpose Depository Institution, required a money transmitter license under Chapter 560, Florida Statutes. Custodia's proposed activities included digital assets and related business services, focusing on non-individual, corporate entity clients in Florida and across the United States.
+Result:
+The Florida Office of Financial Regulation concluded that Custodia Bank, Inc. is exempt from the licensing requirements of Chapter 560, Florida Statutes, based on their status as a financial depository institution. The declaratory statement was issued on December 12, 2023, confirming that Custodia Bank's activities under its proposed business model do not require a money transmitter license in Florida. This allows Custodia Bank to proceed with its business plans without the need for further licensing under the state's Money Services Business Act.
+Licensing Exemption Confirmation for Transmission of Information Only
+Summary:
+LIGHTSPEED TECHNOLOGY SERVICES, LLC requested a declaratory statement from the Florida Office of Financial Regulation to determine if their proposed business model, involving a referral system to a custodian for currency transactions, necessitates a money services business license under Chapter 560, Florida Statutes.
+Result:
+The Florida Office of Financial Regulation issued a declaratory statement confirming that LIGHTSPEED TECHNOLOGY SERVICES, LLC's activities, as described in their business model, do not classify them as a "money transmitter" under Chapter 560, Florida Statutes, and therefore, they do not require a money services business license.
+
+Allen & Overy Takeaways
+
+1. Funds Management:
+? Every dollar in obligations requires a dollar in the bank.
+? If everything enters CMA and then we segregate and only keep contractor funds, it leaves room for OFR scrutiny due to the commingling of funds.
+? The licensee would be receiving funds from IC Operations and sending them back to it. Which can be seen as money transmission.
+? The ideal money flow for Ontop Signs would be to receive all money on Ontop IC’s operational account.
+? Funds should be segregated from the CMA following a consistent pattern. Example: Three times a week, the same days at the same time. 
+
+2. Regulatory Compliance:
+? Stick to operations in Florida or states in the agreed-upon region (AOP); operations elsewhere could be unlicensed activity.
+? Use a money transmitter license (MTL) to custody funds for an unlimited period and manage money transmission and stored value.
+? Names and disclosures should be under the licensed entity.
+? What is a regulated transaction?
+? Regulated Transactions: As a general matter, state regulators care about the regulated volume occurring in their states. Some states may also ask about company-wide regulated volume to get a sense of the broader activity of the licensee, but the focus is typically on the regulated funds' transmissions on behalf of residents in the specific state and/or the provision or issuance of stored value accounts to residents in the specific state.
+? The agent of the payee exemption is not applicable to stores of value or payment instruments (e.g., wallets).
+
+3. Organizational Changes:
+? The core team and officers should ideally be part of the licensee for independent control.
+? Limit the list of control persons to simplify and accelerate licensing processes.
+
+4. Operational Practices:
+? Update regulators about the use of new bank accounts timely if they are to be used for money transmission.
+? Transactions that start and end outside the U.S. do not fall under U.S. money transmission regulations and do not need to be reported.
+? A payment instrument authorization might be needed for operations involving wallets and other payment instruments.
+
+5. Strategic Advice for Licensing and Compliance:
+? Wordsmith business descriptions with open-ended language to accommodate potential expansion and compliance in different jurisdictions.
+? Do not report transactions outside the U.S. if they involve non-residents and do not occur in regulated states.
+? Ensure permissible investments are compliant with regulatory requirements, specifically excluding foreign transmissions.
+
+6. Future Applications:
+? Include payment instruments in business plans and clarify the nature of the wallet as a payment instrument in regulatory filings.
+? Prepare and amend licenses proactively to include necessary operational details and changes.
+? Register as a Money Services Business (MSB) in specific states in anticipation of future operations and compliance requirements.
+
+7. Entity Management and Legal Considerations:
+? Maintain clear distinctions between different corporate entities to avoid regulatory and legal complications.
+? Ensure that operational changes and introductions of new solutions like the Holdings Wallet are compliant with regulatory standards and do not impact financial or licensing prerequisites.
+
+
+
+COLOMBIA
+
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE
+
+Money Transmission
+As an international payment service provider, a license may not be necessary under Colombian regulations if certain conditions are met. A non-supervised entity by the Superintendence of Finance of Colombia (SFC) can operate as a payment service provider if authorized by an EASPBV (Low Value Payment System Administration Entity). This authorization requires the entity to maintain and provide a PCI-DSS certificate, issued by a Qualified Security Assessor (QSA), and supported by an Attestation of Compliance (AoC).
+International payment or transfer activities involving currency exchange are subject to Colombia's foreign exchange requirements. This includes registering in the Exchange Information System and potentially processing transactions through the foreign exchange market. Non-compliance with these obligations can lead to sanctions and fines from the SFC.
+Exchange regulations permit nonresident payment service providers to handle payment services for importing and exporting goods. For imports, the record of card usage suffices as the exchange declaration, whereas for exports, the receipt of payment in the exporter's account meets this requirement. The use of services like You Sign Model for purchasing goods can benefit from this arrangement. While Ontop has structured the foreign exchange control regulation aspects of its business model, further assistance in implementing these regulations is available if needed.
+For more information, please refer to Ontop IC Operations LLC - Memo (DCC.24.07.2024) (VJ+FAS).pdf
+
+Digital Wallet (Stored Value)
+In Colombia, a digital wallet is subject to several regulatory frameworks, especially concerning marketing and promotion:
+(a) Cross-border Services: Ontop's digital wallet, offered on a cross-border basis, faces strict marketing regulations. Foreign financial institutions must use an existing representative office for promotion, which is impractical for Ontop as it is not a financial institution and would require leveraging a partner bank’s infrastructure—a challenging and potentially unfeasible option. Additionally, relying on reverse solicitation (where the client initiates contact) could be seen as exploiting a legal loophole, potentially inviting scrutiny from the Financial Superintendence of Colombia (SFC).
+(b) Banking as a Service Agreement: Another approach is partnering with a supervised and regulated Colombian entity that provides banking as a service, allowing clients to use Ontop’s digital wallet without establishing Ontop as a supervised entity in Colombia. This method, however, mandates that the wallet be in Colombian currency and meet local product requirements, necessitating significant product restructuring.
+(c) Establishing Local Supervision: The most straightforward, yet effort-intensive, approach is to establish Ontop as a supervised entity within Colombia. This would allow Ontop to operate without partnering with another financial institution but requires careful consideration of how Ontop should be incorporated and regulated locally.
+Legal Implications: Operating a digital wallet in Colombia aligns with the legal definition of public money collection on a massive and habitual basis. Engaging in this activity within Colombia without authorization from the SFC is illegal, with penalties including suspension of activities and fines. Additionally, collecting public funds without state authorization constitutes a criminal offense under Colombian law.
+Nevertheless, The wallet is seamlessly integrated into our payroll services offered to clients. This approach leverages the fact that clients are the ones who introduce contractors to our platform. Upon agreeing to the Terms of Service (ToS), contractors inherently accept the wallet as part of their engagement. This strategic positioning helps us argue that the wallet’s promotion is indirect and inherently tied to our payroll services, not a direct solicitation to contractors.
+For more information, please refer to Ontop IC Operations LLC - Memo (DCC.24.07.2024) (VJ+FAS).pdf
+
+Prepaid Card
+Colombian foreign exchange regulations stipulate that foreign currency prepaid cards can only be issued by a regulated foreign financial institution and distributed by a locally authorized foreign exchange intermediary, typically a local financial institution. Before any distribution or promotion, this arrangement must be approved by the Colombian Central Bank. Additionally, the foreign financial institution must demonstrate compliance with anti-money laundering regulations from its country of incorporation.
+If Ontop intends to offer a prepaid card fitting this description, it would need to structure the product through both a foreign and a local financial institution.
+The SFC clarifies that while there is no regulation explicitly prohibiting the issuance of prepaid cards, they must only be used for purchasing goods or services, and this should be their exclusive purpose.
+Additionally, prepaid cards such as the Ontop Card are considered financial services and, as such, must also comply with the Solicitation and Promotion Rule. This requires adherence to specific regulations governing how financial products are marketed and offered to consumers.
+For more information, please refer to Ontop IC Operations LLC - Memo (DCC.24.07.2024) (VJ+FAS).pdf
+
+Solicitation and Promotion Rule
+Whenever a foreign firm engages with a client or counterparty in Colombia, its activities are typically considered as promoting financial or capital-market products, thus falling under Colombian regulatory jurisdiction. Service providers should assess if their activities necessitate a local licensing requirement and ensure compliance with Colombian marketing regulations.
+A general "Promotion Restriction" applies to entities organized outside Colombia with a corporate purpose of offering financial and/or securities-related services or products. Colombian law defines “promotion or advertising” as any communication aimed at or resulting in the initiation of financial or capital-market activities, whether directly or indirectly.
+
+Specifically, foreign entities are prohibited from:
+? Sending employees, contractors, representatives, or agents to Colombia or retaining services of Colombian residents for promotional activities.
+? Engaging in any promotional or advertising activities within Colombia concerning the entity’s services/products.
+Foreign entities may engage in such activities under the following conditions:
+1. Establishing a Representative Office: Such offices must inform potential clients about:
+The nature of products and services offered by the foreign entity.
+? That the promoted products and services are to be supplied by the foreign entity.
+? Legal, financial, commercial, and administrative terms of operations.
+? The representative office’s scope of responsibility and the foreign financial institution’s underlying responsibility.
+? The level of governmental oversight.
+? Any relevant insurance policies or security interests covering potential defaults.
+
+2. Signing a Correspondent Agreement: If promoting capital-market services/products, a foreign entity must have an agreement with a local broker-dealer or financial corporation.
+Per Decree 2555 of 2010, foreign entities without a representation office must avoid any communication that could initiate the purchase of a financial product or service in Colombia.22
+Each of these options carries distinct legal and operational implications, necessitating a comprehensive analysis to determine the most viable strategy for Ontop's integration and operation within the Colombian market.
+
+Baker McKenzie’s Advice for Ontop: 
+It’s advised that Ontop should remove any marketing related to Servitebca from its website and other materials. The current payment structure may lead the Colombian Superintendence of Finance to interpret Servitebca’s activities as unlicensed promotion of financial products or services in Colombia through Ontop. To mitigate this risk, it’s recommended that Servitebca obtain a representative office license to legally promote its products directly to Colombian clients, allowing both Servitebca and Ontop to continue offering the Ontop card in Colombia.
+
+Denton’s Advice for Ontop:
+Marketing and promotion refers to any communication or message that is intended to or has the effect of initiating financial services. This definition is very broad and encompasses direct or indirect acts, which can be made in person or by mass communication.23 Typically this involves obtaining authorization from the SFC to establish a Representative Office in Colombia that will directly carry out marketing and promotion activities and serve as a liaison between prospective clients in Colombia and the foreign financial institution. However, this option is only available to Foreign Institutions that are supervised and regulated as financial or securities-related institutions in their country of incorporation.24
+For more information, please refer to Ontop IC Operations LLC - Memo (DCC.24.07.2024) (VJ+FAS).pdf
+
+Exception for Promotion Rule - the Reverse Solicitation: The Promotion Restriction does not apply in “reverse solicitation” scenarios, where a Colombian client independently contacts a foreign entity without any promotional influence.25 Therefore a foreign credit institution can respond to prospective clients' inquiries about its services and products either from abroad or within Colombia without the need to have a license or a representative office in Colombia. This reverse solicitation must be genuine, so it is crucial to document and substantiate such client initiatives to ensure compliance.26
+
+Additional Considerations: While contractors must agree to Terms of Service specific to the Ontop Card, independent of Ontop Platform’s terms, any promotion or advertising of the Ontop card might be interpreted as an offer of financial service, thus potentially triggering local licensing requirements under Colombian marketing rules.
+
+Conclusions 
+ 
+Money Transmission: Colombia does not regulate money transmission.
+Stored Value (Wallet): The acceptance of the wallet by contractors occurs through their contractual relationship with clients, not through direct marketing efforts from us. This adherence to the reverse solicitation rule argues against the need for registration as a stored value service, leveraging the natural course of contractor onboarding to justify compliance.
+Our engagement strategy, which centers around clients and not directly with workers, coupled with the contractors’ acceptance of the wallet through our payroll ToS, strategically positions us to use the reverse solicitation rule. This minimizes the risks associated with the need for stored value registration.
+Card: While the wallet adheres to the reverse solicitation exemption, the card could potentially fall under the solicitation rule due to active promotion by our financial services team. Although the associated risks are lower, they still exist.
+The involvement of Tebca, a recognized financial institution in Peru, provides a credible backing for the card; however, it does not entirely exempt us from compliance obligations. Integrating card acceptance into the contractor onboarding process similar to the wallet—where contractors accept the card ToS concurrently with the platform ToS—may enhance protection but doesn't fully mitigate the risk of falling under the solicitation rule.
+ Including the card in our onboarding process mirrors our strategy with the wallet, potentially strengthening our case for compliance. However, we must remain cautious about how the card is promoted to avoid explicit solicitation pitfalls.
+
+
+PERU
+MONEY TRANSMISSION, STORED VALUE, AND PREPAID CARD 
+
+Ontop’s expansion into the Peruvian market requires careful consideration of the regulatory framework, especially with regard to e-money institutions, money transmission, and compliance with AML/KYC regulations. In Peru, financial services are heavily regulated by various governmental bodies, such as the Superintendencia de Banca, Seguros y Administradoras de Fondos de Pensiones (SBS) and Banco Central de Reserva del Perú (BCRP). 
+
+Money Transmission
+In Peru, money transmission and e-money issuance are governed by Law N° 29985, which was enacted in 2013. This law establishes the regulatory framework for electronic money institutions (EMIs) and defines the rules for issuing and managing electronic money. Only companies authorized by the Superintendencia de Banca, Seguros y Administradoras de Fondos de Pensiones (SBS) are allowed to issue e-money in Peru. These entities must meet stringent requirements, including proving the monetary value stored in an electronic device represents a credit right against the issuer and can be transformed into cash at face value.
+However, the regulations apply only to companies operating locally under Peruvian jurisdiction. Since Ontop’s wallet services are managed by a foreign entity and are not directly provided from within Peru, it is not subject to local licensing requirements for e-money issuance. Importantly, there are no prohibitions against Peruvians acquiring foreign financial products, which makes Ontop Wallet accessible to Peruvian users without breaching local law.
+
+Stored Value
+Stored value in the form of electronic money is carefully regulated under Law N° 29985 and Supreme Decree Nº 090-2013-EF. These laws are designed to ensure financial inclusion, with e-money defined as monetary value stored electronically and used for general purposes, such as acquiring goods and services. According to the law, the value stored must be equal to the funds received, convertible to cash, and accepted as a means of payment by entities other than the issuer. It also cannot accrue interest or be considered a bank deposit.
+Ontop's stored value services, offered through its digital wallet, are managed by a foreign entity. As these services are not directly offered or marketed within Peru, Ontop is not immediately subject to the regulatory requirements imposed on local e-money issuers. However, Ontop must be cautious about any potential indirect offerings or promotions of its wallet services to avoid regulatory scrutiny. Additionally, if Ontop plans to offer its wallet services internally within Peru in the future, it would need to comply with local regulations, including obtaining the necessary authorization from the SBS.
+
+Solicitation and Promotion Rules
+Peru has strict rules regarding the promotion and solicitation of financial services. The laws, especially around e-money issuance and prepaid financial products, are designed to protect consumers and ensure that financial services are promoted transparently and responsibly. Any financial product or service offered within Peru must be clear in its terms and conditions, and promotions must not be misleading or deceptive.
+Ontop's current approach of limiting promotional efforts to its existing platform users, primarily through online communications, significantly reduces the risk of violating solicitation rules in Peru. Since the Ontop Wallet and prepaid cards are not directly marketed to the Peruvian public or promoted through physical establishments, the risk of regulatory scrutiny is minimal. Nevertheless, Ontop must continuously ensure that all advertising materials and communications comply with local standards to avoid potential regulatory penalties.
+
+Compliance with AML/KYC Regulations
+Peru has robust Anti-Money Laundering (AML) and Know Your Customer (KYC) regulations. These requirements are set forth in Acts 29038 and 27693 and enforced by the Unidad de Inteligencia Financiera (UIF) under the supervision of the SBS. Any financial institution providing money transmission or e-money services must implement policies to prevent money laundering and terrorism financing (AML/CFT). This includes appointing a compliance officer, conducting regular audits, and reporting suspicious transactions to the UIF.
+Even though Ontop’s services are managed by a foreign entity, it is essential for the company to maintain strong AML/KYC procedures that align with both international and Peruvian standards. Ontop must ensure that its platform includes due diligence mechanisms for customer identification and the reporting of suspicious activities, as required by Peruvian law. Additionally, any records relating to AML/CFT compliance must be maintained for at least five years, as mandated by local regulations.
+Peru is classified as a jurisdiction of primary concern for money laundering and financial crimes by the U.S. State Department, highlighting the need for Ontop to stay diligent in its AML compliance efforts.
+Regulatory Enforcement Agencies
+Several key regulatory agencies oversee financial services in Peru:
+? Superintendencia de Banca, Seguros y AFP (SBS): The SBS is the principal authority responsible for the regulation and supervision of the financial system in Peru, including banks, insurance companies, and e-money issuers. The SBS ensures that these entities comply with all relevant laws, including those related to AML/CFT.
+? Banco Central de Reserva del Perú (BCRP): The central bank of Peru manages the country’s monetary policy and ensures the stability of the financial system. While BCRP does not regulate e-money or prepaid services directly, its guidance influences the financial ecosystem.
+? Superintendency of the Securities Market (SMV): The SMV oversees the securities market in Peru. While it currently does not regulate cryptocurrencies, it plays a crucial role in the overall regulatory environment for financial products.
+? The Secretariat of Digital Government: As part of the national effort to drive digital transformation, this body regulates digital infrastructure, ensuring that financial institutions adopt proper digital protocols and comply with the National Digital Transformation System.
+
+Prepaid Card
+E-money institutions (or electronic money institutions) have been regulated in Peru since 2013 after Law N° 29985 was issued. Law N° 29985 regulates the issuance of electronic money, determines the companies authorized to issue it, and establishes the regulatory and supervisory framework for Electronic Money Issuing Companies.
+According to Law N° 29985, e-money is defined as monetary value stored on electronic media that is designed to serve general purposes, which means that it may be used to acquire goods and services and not just to top up cards of limited usage, like cellphone cards and transportation cards, among others. It differentiates from other forms of the electronic representation of monetary value because it is accepted as a means of payment by entities or persons other than the issuer and has a cancellation effect, it is issued for a value equal to the funds received, it is convertible to cash according to the monetary value available to the holder at face value, and it does not constitute a deposit and does not generate interest. 
+Now, regarding the issuance of electronic money, Law N° 29985 explains in stricto sensu that it is the conversion of money into electronic money for the same value that is received through its storage in an electronic medium. Thus, e-money institutions operate by issuing electronic money and providing other operations associated with it, such as conversion to cash, transfers, payments, and any movement or operation related to the monetary value held by the holder
+The following are the operational requirements set by Peruvian regulation for the issuance and administration of electronic money:
+What corporations can operate as e-money institutions?
+Only companies operating under the supervision of the Superintendency of Banking, Insurance and Private Pension Fund Administrators (SBS), listed in Article 16 paragraph A and Article 17 paragraph 6 of Law 26702, General Law of the Financial System and the Insurance System and Organic Law of the Superintendency of Banking and Insurance, may issue electronic money.
+Focusing on Ontop’s card-specific case, Servitebca is authorized to operate as an e-money institution under the terms set above.
+
+How should e-money institutions operate according to  Law N° 29985?
+The issuance of electronic money must be associated with an electronic money account corresponding to a duly identified holder in accordance with the rules established by the SBS. 
+They cannot establish a limit to the validity (expiration) of the electronic money funds other than the one established by law (10 years after no movement). 
+They must provide the holder of electronic money the ability to request the reconversion to cash of the monetary value at his disposal at its nominal value, totally or partially. 
+The contract entered into by the electronic money issuer and the electronic money holder shall clearly and expressly stipulate the conditions of conversion to cash, which must be informed to the electronic money holder before the latter becomes subject to the corresponding contract, in accordance with the applicable provisions on transparency of information and/or consumer protection.
+Thus, as an e-money company, Servitebca is subject to comply with these operational mandates, among others included in Decree Nº 090-2013-EF, which regulates the application of Law N° 29985.
+
+What are the conditions and restrictions for e-money accounts?
+? They may be opened by national or foreign natural persons.
+? They are subject to the maximum amount limits established by the SBS in accordance with AML compliance laws. 
+The latter endorses the issuance of e-money cards to foreign (non-Peruvian) natural persons by Servitebca.
+
+Lazo Abogados’ Advice for Ontop 
+? Possibility of increase fees, or charge mark-ups fees
+Since Servitebca issues the prepaid electronic money card offered by Ontop, it is crucial to consider the regulatory framework applicable to an electronic money issuer like Servitebca. As an electronic money issuer, Servitebca must adhere to the provisions of the Special Regime Regulation for Market Conduct Management of the Financial System (Régimen Especial para la Gestión de Conducta del Mercado del Sistema Financiero), specifically those applicable to companies in Segment B, which pertains to electronic money issuers.
+Regarding commission charges, the Special Regime Regulation for Market Conduct Management of the Financial System stipulates that commissions are fees for services provided by electronic money issuers. These commissions must be associated with a previously agreed-upon service and reflect a real and demonstrable cost. To comply with these requirements, electronic money issuers must maintain the necessary documentation to substantiate these commissions, clearly demonstrating the existence of services that justify passing these costs on to the client.
+Consequently, Ontop, through Servitebca, may charge a markup fee, provided it complies with the provisions of the Special Regime Regulation for Market Conduct Management of the Financial System. However, it is important to note that Ontop cannot directly charge the markup fee to the prepaid card/electronic money account users. Additionally, if a commission is charged without adhering to these provisions, it could result in liability for Servitebca, which Ontop may need to assume under the indemnity clause.
+In order to comply with the market conduct regulations applicable to Servitebca, the commission charged must correspond to a previously agreed-upon service and a real and demonstrable cost. Servitebca must also have all necessary documentation to demonstrate the existence of a service that justifies passing this commission on to the client/user. The Ontop Card Provider Contract states that the services referred to in that contract are subject to commissions provided in a tariff schedule given to the client. This means that Servitebca (i) has such a tariff schedule and complies with delivering/communicating it to the client; and (ii) that any commission charged has demonstrable support.
+? Terms of Service language 
+Regarding the Card TOS, we believe it provides some protection to Ontop against the platform user, as it informs the client/user that this commission applies, though not necessarily to Servitebca. It is important to note that the platform (SaaS) is a service governed by different terms and laws than those applicable to the client/user who holds an electronic money account opened with Servitebca. Under the Card TOS, you inform the client/user that this charge may apply for transactions conducted in a currency other than USD, but this does not negate Servitebca's obligation as the provider of the prepaid card and electronic money account to comply with the applicable Peruvian market conduct regulations, such as having sufficient support for the commission.
+? Indemnification Clause under the Agreement with Servitebca 
+Regarding the indemnity issue, the indemnity clause in the contract with Servitebca establishes, as one of the conditions for indemnification, that claims must not arise from the action or inaction of the indemnified party. Although it is common to include in these clauses that there is no obligation to reimburse the affected party for willful or negligent actions or omissions by the affected party, the wording included seems sufficient to argue to Servitebca that charging a commission contrary to market conduct regulations is not something Ontop should be responsible for. However, if you decide to charge the commission, we recommend meeting with Servitebca's market conduct team to ensure full compliance with market conduct management regulations. We know the Servitebca team well, so please let us know if we can be of any assistance.
+? User Residence requirements
+Regarding your second inquiry about residency requirements, it should be noted that this requirement applies only to simplified electronic money accounts, which can only be opened by national or foreign residents, notwithstanding other restrictions applicable to such accounts, such as transaction limits. This restriction does not apply to general electronic money accounts, which we understand to be the type of account Servitebca offers to Ontop users. It is important to note that the prepaid card is merely a medium for using electronic money, with no limits on who can use the card, but only on the type of electronic money account to which users can access through prepaid cards or other electronic money mediums (such as mobile phones, for example).
+For more information about the Card in Peru, please refer to ontop Mail - RFP - Peruvian Financial Services Regulation.pdf ONTOP - Legal Report on Servitebca Agreement (SUMARA190623)https://cdn.www.gob.pe/uploads/document/file/253276/228047_file20181218-16260-1v255p.pdf?v=1545179201 https://www.bcrp.gob.pe/docs/Transparencia/Normas-Legales/Circulares/2020/circular-0003-2020-bcrp-ingles.pdf 
+
+Conclusion
+Ontop’s regulatory strategy for Peru must focus on adhering to the local framework for e-money issuance and money transmission, while ensuring compliance with AML/KYC regulations. Given that Ontop operates as a foreign entity, the immediate regulatory risks are minimal, but the company must maintain vigilance to avoid inadvertently breaching local laws. For Ontop's Card, issued in partnership with Servitebca, it is crucial that the operational requirements set by Law N° 29985 and its regulations are strictly followed. While Ontop is not directly subject to local regulations as a foreign entity, it must ensure that Servitebca adheres to the regulations to avoid potential liabilities and to offer compliant financial services to users.
+Additionally, Ontop must continue to monitor any developments in Peruvian law, particularly as it relates to cryptocurrencies and financial technology, to ensure compliance as the regulatory landscape evolves.
+By aligning its operations with both local and international regulations, maintaining robust AML/KYC procedures, and managing promotional activities responsibly, Ontop can operate within the Peruvian market effectively while minimizing regulatory risks.
+
+ARGENTINA
+
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE
+
+Regulatory Analysis
+Beccar Varela has conducted a detailed analysis concerning Ontop’s array of financial services in Argentina, including money transmission, stored value systems (Ontop Wallet), prepaid card services (Ontop Card), and compliance with solicitation and promotion regulations. The following is a comprehensive summary of the pertinent regulatory frameworks and their implications for Ontop’s operations. 
+The Argentine Central Bank (BCRA) oversees the national payment system (SINAP), empowering it to regulate electronic payments and electronic money. As of 2020, BCRA regulates "Payment Service Providers" (PSPs). While all PSPs are under this regulatory scope, only specific functions necessitate registration and targeted regulation.
+? PSPs that offer “Payment Accounts” (PSPCP): These PSPs provide peso-denominated "payment accounts" that enable users to initiate and receive payments without restrictions.
+? Initiators of Payments (PSI): PSIs send valid payment instructions on behalf of customers to payment or banking account providers or payment instrument issuers.
+? Interoperable Digital Wallets (IDW): IDWs are platforms (mobile apps or websites) that allow users to make instant payments at merchants via QR codes, using enrolled accounts or cards.
+? ATM Networks: This role involves managing transactions made through ATMs.
+? Electronic Transfer Networks (ETN): ETNs process and transmit electronic instructions for moving funds between financial entities.
+? Acceptors of Immediate Transfers: These entities enroll merchants into transfer-based payment schemes, facilitating and confirming payment transactions.
+? Acquirers of Payments with Cards: These entities enroll merchants into card payment schemes, facilitate payment initiation, and confirm transactions.
+? Sub-acquirers or Aggregators of Payments with Cards: These act as intermediaries, giving merchants access to payment schemes and processing payments on their behalf using a Merchant ID.
+? Extra-banking Collection Companies of Taxes and Other Services: These companies collect payments or taxes/services on behalf of third parties through a network of agents, accepting various payment instruments.
+In Beccar Varela’s understanding, and we corroborate with that, the only regulated functions that could assimilate to the current Ontop’s Wallet and its associated services (as money transfers) are the PSPCP, the PSI, the IDW and the ETN roles.
+Money Transmission 
+The PSI and ETN could fall under the money transmission aspect since these involve managing payment instructions and processing electronic fund transfers. However, as explain in Beccar Varela’s legal opinion, given that, Ontop does not currently initiate or process any payments or remittances within the national payment system of Argentina (namely, any such services are offered and performed by Ontop out of Argentina, through foreign or international payment systems), Ontop would not be required to register in Argentina, either as a PSI or ETN.
+
+Digital Wallet (Stored Value)
+The PSPCP,  generally pertains to e-money wallets and prepaid methods. To qualify as a "payment account" under BCRA, several criteria must be met, including:
+? Operation by a PSP within SINAP
+? Peso denomination
+? Unrestricted fund accessibility for the user
+? Interoperability with SINAP for instant transfers
+Given that Ontop Wallet is not Peso-denominated, it does not fall under the PSPCP registration requirement.
+Additionally, regarding IDW, it applies to digital platforms facilitating payments via QR codes or similar technologies. As Ontop Wallet lacks this functionality in Argentina, IDW registration is not applicable.
+Therefore, according to Beccar Varela’s understanding, under the current business model and services, Ontop does not require license, registration, or authorization to continue providing money transmission and stored value services in Argentina.
+
+Prepaid Card
+The Ontop Card, offered in partnership with a financial institution outside Argentina, is part of Ontop's broader suite of services provided to contractors. While this setup provides a strategic advantage by leveraging international partners, it also brings certain regulatory considerations that must be carefully navigated to avoid compliance issues in Argentina.
+
+The Ontop Card is provided through a partnership with a Peruvian financial institution. This arrangement gives Ontop a layer of compliance protection, as the financial institution assumes regulatory responsibility in its home jurisdiction. However, the foreign nature of this partnership does not automatically exempt Ontop from local regulatory requirements in Argentina, especially if the card is being actively marketed to Argentine residents. Although the card is not issued by a local entity, Argentine regulators may still scrutinize its promotion and usage if it is offered to contractors or clients within Argentina.
+Under Argentine law, the issuance and management of prepaid cards and related financial products may require specific registrations, particularly if the services are offered directly within the country or marketed to Argentine residents. The Argentine Central Bank (BCRA) closely monitors financial products that are tied to the national payment system or used for payments within Argentina. While the Ontop Card itself may not operate through the local payment system (SINAP), it could still raise regulatory concerns if marketed explicitly to Argentine users.
+
+Solicitation and Promotion Regulations
+Despite Ontop's non-participation in regulated activities, attention must be given to how services are marketed to Argentine residents. Misrepresentations in advertising could lead to sanctions by BCRA or the Unidad the Información Financiera IUIF). It is advised that Ontop avoids extensive advertising campaigns and direct solicitation in Argentina. Additionally, terms of service and the disclaimers should clearly inform users about the non-regulatory status of Ontop Wallet in Argentina. This way, Argentine users do not confuse Ontop’s license and registrations in the U.S. with possible license and registrations in Argentina. 
+Foreign Exchange (FX) Regulations
+The regulatory landscape for foreign exchange (FX) in Argentina is governed by specific laws that apply to entities operating within the FX market. Entities that are involved in the exchange of currencies, especially those engaging in remittances through the official FX market, are required to obtain a license as an FX Operator. This license is essential for entities that intend to facilitate or execute foreign currency transactions through Argentina's regulated financial system.
+For Ontop, the scenario is distinct as the company does not participate in remittances through the official FX market. Ontop's operations involve handling transactions through alternative, international payment systems, which do not fall under the same regulatory requirements as those transactions processed through the official FX channels. As such, Ontop is not mandated to secure an FX Operator license in Argentina, provided that its operations continue to bypass the official FX market. This exemption from obtaining the license offers Ontop the flexibility to manage cross-border transactions without the stringent oversight applied to traditional FX market participants.
+
+Anti-Money Laundering (AML) Compliance
+AML regulations in Argentina are targeted at preventing money laundering activities that might occur through financial transactions, including those involving prepaid cards, cross-border remittances, and other payment processing activities. These regulations require entities engaged in such services to register with the UIF and adhere to strict monitoring and reporting standards to ensure the transparency and legality of financial flows.
+However, Ontop's operational model mitigates the applicability of these local AML regulations. Since Ontop's services related to prepaid cards, remittances, and payment processing are managed and executed from outside Argentina, the company is not directly subject to Argentina's AML registration and compliance requirements. This international aspect of Ontop's operations helps in circumventing the local AML regulatory framework, thus reducing the regulatory burden on the company.
+Despite this exemption, it remains crucial for Ontop to maintain robust internal AML procedures and cooperate with international AML guidelines to ensure compliance with global standards. This approach not only helps in managing risks associated with money laundering but also reinforces Ontop's commitment to operating with integrity and responsibility in the global financial ecosystem.
+
+Financial Intermediation
+Financial intermediation involves the process by which an entity reallocates funds from the CMA’s third-party beneficiaries  This activity is traditionally associated with banks and other licensed financial institutions that accept deposits from the public and extend credit to individuals and businesses. In the context of Ontop's operations, particularly the use of funds within the Ontop Wallet, there is a potential regulatory concern that needs to be addressed.
+Should Ontop consider utilizing the funds deposited in the Ontop Wallets to provide credit services, such as loans or credit advances to users, this action could classify the platform as engaging in financial intermediation. This is a significant classification because, under Argentine law, any entity performing financial intermediation must possess a banking license. This requirement ensures that all entities engaging in such activities are subject to rigorous regulatory oversight, including compliance with capital adequacy, risk management, and consumer protection standards.
+Therefore, Ontop should either refrain from use fund from clients and workers or careful analysis the regulatory implications of such funds in order not to trigger banking licenses requirements.
+
+Conclusion
+Money Transmission: Ontop does not engage in money transmission within Argentina’s national payment system, avoiding the requirements for registration with local authorities. This disengagement from local payment systems means Ontop operates outside the regulatory scope for money transmission within Argentina, avoiding additional licensing complexities.
+Stored Value (Wallet): Since the Ontop Wallet is not Peso-denominated nor integrated with the SINAP, it does not meet the criteria that require registration as a Payment Service Provider of Payment Accounts (PSPCP) under Argentine law. Ontop's approach of offering the wallet as part of the service package to contractors who are brought on board by clients aligns with local regulations by not necessitating a specific financial service registration for the wallet.
+Card: The Ontop Card, linked to the Ontop Wallet, is provided in collaboration with financial institutions outside of Argentina. This arrangement generally sidesteps Argentine regulations requiring registration for card issuers or payment service providers, as the card is part of a broader service offered to international contractors. However, Ontop must be careful in how the card is marketed and provided to ensure it does not inadvertently trigger local regulatory requirements, such as those pertaining to direct marketing or financial solicitation in Argentina.
+
+In summary, Ontop’s operations in Argentina, involving the wallet and card services, are structured to avoid the complexities of local financial service registrations by leveraging international partnerships and focusing on services that do not strictly fall under local regulatory definitions. However, a cautious approach in marketing and service delivery is essential to prevent potential regulatory issues.
+
+For more information, please refer to Memorándum - Regulatory analysis for the Ontop Wallet (18092024).docx
+
+
+MEXICO
+
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE
+
+Regulatory Analysis
+Ensuring compliance within Mexico's regulatory framework is critical for Ontop, given the strict oversight of the country’s financial regulatory bodies. These include:
+? Banco de México (Central Bank of Mexico): This institution is responsible for maintaining the stability of the national currency and the efficient operation of financial and payment systems. Banco de México plays a key role in regulating monetary policy and overseeing the functioning of financial markets. For Ontop, ensuring that its financial services align with the regulations established by the central bank is crucial for maintaining operational legitimacy.
+? National Banking and Securities Commission (CNBV): The CNBV is the primary body for supervising and regulating financial institutions in Mexico, ensuring adherence to financial system laws, including those concerning money transmission and electronic payment services. Ontop’s engagement with the CNBV is essential, especially in securing the required authorizations and licenses for money transmission and stored value services. The CNBV also sets forth requirements regarding Anti-Money Laundering (AML) and Counter-Financing of Terrorism (CFT), demanding that Ontop’s business model complies with these provisions.
+? National Commission for the Defense of Financial Services Users (CONDUSEF): This commission is responsible for protecting and defending users of financial services. It ensures that financial service providers like Ontop are transparent in their operations and that consumers are not misled. Compliance with CONDUSEF guidelines is necessary to safeguard Ontop from reputational risk and potential penalties related to consumer protection.
+For Ontop, adherence to the regulations set by these authorities is essential not only to maintain operational legality but also to uphold the trust and integrity of its services. Full compliance with these bodies helps Ontop offer reliable and secure financial services, while also contributing to the stability and health of Mexico's financial system.
+
+Money Transmission
+In Mexico, money transmission activities are strictly regulated and require authorization from the CNBV. The process includes comprehensive documentation and adherence to AML/CFT standards. Authorization for money transmission also demands a detailed review of the entity’s operational models, technological infrastructure, and financial soundness.
+Ontop mitigates the complexity of these requirements by partnering with Payment Service Providers (PSPs). By using PSPs, Ontop ensures that its money transmission activities are conducted in compliance with local regulations without the need for obtaining a standalone license. In cases where Ontop receives funds directly from clients' bank accounts, these transactions are also covered, as they involve regulated financial institutions. This model is particularly beneficial in ensuring that Ontop remains compliant with Mexican law while minimizing the need for direct regulatory engagement.
+Failure to comply with Mexico’s licensing requirements for money transmission can result in severe penalties, including significant monetary fines and even imprisonment. This highlights the importance of maintaining compliance to avoid legal repercussions. By leveraging PSPs and focusing on indirect service provision, Ontop minimizes its regulatory exposure.
+
+Stored Value
+Stored value services, including digital wallets, are regulated under the Fintech Law in Mexico, and typically require authorization from the CNBV. However, Ontop's digital wallet is managed by a foreign entity and is not directly offered to Mexican users. This distinction means that the wallet service operates under a different regulatory framework and may not fall under the scope of local electronic payment regulations unless offered internally within Mexico.
+Since Ontop negotiates with clients directly, and clients are responsible for onboarding workers, the Ontop Wallet is not marketed directly to Mexican consumers. Workers accept the wallet’s terms of service upon joining the platform, reinforcing the argument that Ontop does not actively promote or offer the service in Mexico. While Mexican regulations do not offer an explicit reverse solicitation exemption, this approach strengthens Ontop’s position if questioned by regulators.
+Ontop must still manage the wallet service carefully to avoid inadvertently triggering regulatory oversight, and it must ensure that any interactions with Mexican consumers remain compliant with international regulations that could affect its operations. Continuous monitoring of regulatory changes is essential to maintain compliance and avoid any inadvertent breaches of local laws.
+
+Prepaid Card
+The prepaid card linked to Ontop's wallet is similarly managed by a foreign entity, which aligns the card with international rather than Mexican standards. Nevertheless, the manner in which the card is marketed and used within Mexico could increase the likelihood of regulatory scrutiny. Mexican law tightly controls the solicitation of financial products, meaning that any promotional efforts around the prepaid card need to be carefully managed.
+Ontop should update its disclaimers to clarify that the card is intended solely for workers using the Ontop platform. This will help distinguish the card as part of a broader financial service package and not a standalone product being marketed to the general public. 
+Given the sensitivity around financial product promotions in Mexico, Ontop must ensure that all communications around the card are transparent, accurate, and compliant with both local and international marketing regulations. The low-key approach, such as limiting promotions to emails or WhatsApp and targeting existing platform users, further reduces the risk of attracting unnecessary regulatory attention.
+
+Solicitation and Promotion Rule
+Mexican law imposes stringent restrictions on how financial services can be advertised and promoted. The primary goal is to protect consumers from deceptive or misleading practices, and to ensure that all promotional materials accurately reflect the services offered and their limitations.
+Ontop’s marketing strategy, which centers around seasonal promotions via email or WhatsApp, minimizes the risk of being perceived as engaging in direct solicitation. However, the company must maintain transparency in its advertising efforts, ensuring that all marketing materials comply with both local and international standards. It is important to clearly state that Ontop’s services are not offered to the general public in Mexico or through physical establishments, which helps to maintain a low profile and avoid regulatory risks.
+To remain compliant, Ontop must continue to closely monitor its marketing efforts, ensuring that any changes to the regulatory landscape are reflected in its promotional strategies. This will help the company avoid potential penalties related to improper solicitation and maintain its reputation as a compliant financial service provider.
+
+CRS’ legal Advice 
+CRS has advised that Ontop’s business model, which relies heavily on partnerships with Payment Service Providers (PSPs) and indirect service offerings, poses a low regulatory risk within the Mexican market. Given that Ontop does not directly market to the public or establish a physical presence in Mexico, the overall regulatory exposure is minimal. However, it is crucial for Ontop to maintain vigilance, particularly regarding potential tax implications and the ongoing evaluation of whether its operations in Mexico could constitute a permanent establishment. CRS further suggests that Ontop should consider forming strategic partnerships with local, licensed entities or even establishing a subsidiary in Mexico to fully comply with the evolving legal landscape, ensuring seamless operations in the country.
+
+Conclusion
+Ontop's approach to operating in Mexico, through the use of PSP partnerships and careful marketing strategies, aligns well with local regulatory expectations while minimizing its exposure to regulatory and operational risks. By partnering with licensed entities and avoiding direct marketing to the general public, Ontop effectively reduces the likelihood of facing regulatory challenges.
+To further solidify its compliance strategy, Ontop must continuously monitor regulatory developments in Mexico, ensuring that its operations remain aligned with any changes to local laws. By doing so, Ontop can maintain its operational integrity and continue to offer secure, compliant financial services in the Mexican market.
+Money Transmission: By partnering with PSPs, Ontop has successfully covered its money transmission activities under Mexican regulations. This partnership model ensures compliance without the need for direct licensing, particularly as funds received from clients' bank accounts are handled through regulated financial institutions.
+Stored Value (Wallet): Ontop's digital wallet, managed by a foreign entity, is not directly offered within Mexico, and therefore does not fall under Mexican regulatory jurisdiction.
+Prepaid Card: The prepaid card, like the wallet, is managed by a foreign entity and follows international standards. However, the way the card is promoted within Mexico could increase regulatory scrutiny. 
+? Updating disclaimers and limiting direct promotional efforts are key measures that will help Ontop avoid falling into direct solicitation, which is tightly regulated under Mexican law.
+Solicitation and Promotion Rule: Mexican law imposes strict guidelines on how financial services are advertised. 
+? Ontop’s approach of negotiating with clients and onboarding workers through the platform without direct promotion of the wallet service helps maintain a low regulatory risk.
+? Ontop's current marketing strategy, focused on emails and WhatsApp messages to existing platform users, minimizes the risk of being perceived as directly soliciting financial services. However, Ontop must ensure that its promotional activities remain transparent and compliant with both local and international standards to avoid potential penalties.
+For more information, please refer to Ontop - Legal Analysis. Operation of ONTOP Financial Services Model.pdf
+
+
+
+BRAZIL
+
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE
+
+Regulatory Analysis
+Ensuring compliance with Brazil’s regulatory framework is essential for Ontop’s proposed “You Sign” payment services model, particularly given the stringent requirements imposed by Brazilian financial authorities. The regulatory landscape, primarily overseen by the Central Bank of Brazil (BCB) and guided by the National Monetary Council (CMN), mandates operational licensing, supervisory compliance, and adherence to specific governance standards for payment institutions, electronic money issuers, and acquirers. Laws such as Law No. 12,865/2013, which governs payment arrangements and institutions, and Law No. 10,214/2001, which defines the roles of clearinghouses, provide the legal framework for Ontop’s operations.
+Ontop’s compliance with BCB resolutions, particularly Nos. 80/2021, 81/2021, and 96/2021, is critical to maintaining operational legitimacy. The CMN’s directives further shape governance standards, ensuring that Ontop aligns with Brazil’s financial system requirements. These frameworks demand precise compliance strategies to mitigate regulatory risks, avoid penalties, and build trust in Ontop’s financial services.
+In addition, BCB Resolution No. 317/2023 establishes a maximum period of 360 days for analyzing authorization requests once all documentation has been submitted. The licensing process requires substantial preparation, including the submission of declarations, business plans, financial statements, and detailed proof of governance and technical qualifications. Legal and consulting fees may amount to BRL 300,000 or more, depending on the project’s scope.
+
+Money Transmission
+Under Brazilian law, money transmission, including fund transfers and payroll facilitation, requires licensing as a payment institution. Ontop’s “You Sign” model intermediates funds via the Ontop Wallet and prepaid card, potentially classifying it as an electronic money issuer. To comply with BCB Resolution No. 80/2021, Ontop must manage payment accounts while avoiding unauthorized activities like lending or credit issuance.
+Mitigation strategies include leveraging Banking-as-a-Service (BaaS) models, or partnering with eFX provider, or authorized local Payment Service Providers (PSPs). Notably, the eFX model is exempt from prior BCB authorization if transactions are limited to cross-border payments and adhere to the USD 10,000 transaction cap outlined in BCB Resolution No. 277/2022. These partnerships must align with the exemption requirements. Additionally, emphasizing the cross-border nature of Ontop’s operations—where transaction settlements occur outside Brazilian territory—can reduce regulatory scrutiny, provided that Ontop avoids activities that may be interpreted as targeting Brazilian residents or conducting business locally. However, failure to comply with money transmission licensing requirements could result in administrative penalties, including fines up to BRL 2 billion under Law No. 13,506/2017.
+
+Stored Value (Digital Wallet)
+The Ontop Wallet, classified as an electronic money issuer, is regulated under BCB Resolution No. 96/2021. If Ontop’s wallet is deemed to operate locally, BCB authorization as a payment institution will be required. The wallet’s categorization depends on whether funds are deposited or held under Ontop’s management.
+Mitigation measures include maintaining wallet operations under foreign jurisdiction, limiting active promotion in Brazil, and avoiding local accounts denominated in Brazilian Reais (BRL). Explicit disclaimers should emphasize that services are provided under U.S. jurisdiction and are not actively solicited in Brazil. Additional safeguards, such as a notice indicating that Ontop’s services are not intended for Brazilian residents, further mitigate regulatory exposure.
+
+Prepaid Card
+The Ontop Card, issued through Servitebca, a Peruvian financial institution, aligns with Ontop’s international operational model. However, Brazilian law scrutinizes financial products marketed locally, including prepaid cards linked to stored value services. While the card is not actively marketed within Brazil, its association with the Ontop Wallet may attract regulatory attention.
+In order to address this, Ontop must clearly define the card’s foreign issuance and international scope within its Terms of Service (ToS). Additionally, disclaimers should emphasize the card’s non-solicitation policy, ensuring compliance with Brazilian regulations.
+
+Solicitation and Promotion Rules
+Brazil enforces strict regulations on financial product advertising to protect consumers. Promotional efforts targeting Brazilian audiences, such as marketing in Portuguese or facilitating payments in BRL, are prohibited without authorization. Factors like hosting content in Portuguese or facilitating BRL payments have been used in case law to classify foreign companies’ operations as local.
+
+c Referrals from corporate clients or workers already using the platform pose a lower regulatory risk.
+
+Legal Risks and Subsidiary Implications
+Failure to comply with Brazilian regulations may lead to fines up to BRL 2 billion under Law No. 13,506/2017 or criminal liability under Law No. 7,492/1986. The risks of enforcement are low if transactions occur outside Brazil’s jurisdiction. However, Brazilian case law has demonstrated that subsidiaries may be held liable for group-wide activities under the appearance doctrine and economic group liability principles.
+
+Conclusion
+Ontop’s expansion into Brazil through its “You Sign” model requires a strategic balance of compliance with local regulations and leveraging international frameworks. To minimize risks, Ontop should emphasize disclaimers, limit active promotions, and partner with licensed PSPs or BaaS providers.
+The adoption of clear disclosure policies, coupled with strict adherence to regulatory boundaries, will further mitigate risks. By proactively aligning with Brazil’s evolving financial regulatory framework and establishing robust compliance practices, Ontop can deliver legally sound and seamless payment solutions while safeguarding its operations in Brazil.
+For more information, please refer to OnTop - Legal Memo - 23122024.docx
+
+
+ECUADOR
+
+MONEY TRANSMISSION, STORED VALUE, PREPAID CARD, AND SOLICITATION AND PROMOTION RULE
+
+
+Regulatory Analysis
+Ensuring compliance with Ecuador’s regulatory framework is essential for Ontop’s activities, particularly under its “You Sign” model, which includes digital wallet services and payments to contractors. Ecuador’s financial regulations, governed by the Central Bank of Ecuador (BCE) and the Superintendence of Banks (SB), impose specific requirements on entities engaging in payment processing and electronic money services.
+Ontop’s current operations do not involve local payment processing, the issuance of credit or debit cards within Ecuador, or financial fundraising activities. Additionally, Ontop does not promote or advertise its services locally, nor does it connect Ecuadorian contractors with Ecuadorian clients. Payments are processed through local Payment Service Providers (PSPs) that are duly qualified as auxiliaries of Ecuador’s financial system, ensuring alignment with local regulations. Ontop’s digital wallet operates from the United States, avoiding direct interaction with Ecuador’s financial system or auxiliary payment systems.
+Money Transmission and Digital Wallets
+Ecuador’s regulations classify electronic wallets as means of payment that allow users to perform real-time payments, collections, and transfers. Only entities authorized by the BCE, such as Specialized Societies of Electronic Deposits and Payments (SEDPES), financial institutions, or auxiliaries of the financial system, may provide these services. Ontop’s digital wallet operates from the United States, and its activities do not directly involve Ecuadorian financial systems or auxiliary payment systems. Thus, Ontop is not required to incorporate locally or qualify as a SEDPES or auxiliary of the financial system unless its operations shift to include local transactions.
+Key requirements for entities operating electronic wallets in Ecuador include:
+? SEDPES Registration: Incorporation as a corporation or branch with a sole purpose of facilitating payments, with a minimum capital of USD 500,000, followed by BCE authorization and notification to the SB.
+? Auxiliary Companies: Qualification through the SB as auxiliaries of the financial system for entities processing electronic means of payment.
+Ontop avoids these requirements by operating through qualified PSPs and maintaining foreign jurisdiction for its digital wallet services.
+
+Legal Risks and Implications
+Ontop does not engage in financial intermediation in Ecuador. Financial intermediation, defined as the collection of resources for unauthorized activities, is a regulated activity subject to severe penalties, including imprisonment under Ecuador’s Organic Monetary and Financial Code and the Comprehensive Organic Criminal Code (COIP).Ontop mitigates these risks by facilitating payments exclusively through qualified PSPs, ensuring full compliance with local regulations.
+If Ontop were to process payments locally, it would need to incorporate as a local company and obtain the relevant qualifications. Failure to do so could lead to regulatory sanctions or imprisonment for unauthorized activities. However, under the current model, Ontop remains compliant by relying on qualified intermediaries and avoiding direct involvement in the Ecuadorian financial system.
+
+Tax Compliance Considerations
+If Ontop were to domicile or incorporate in Ecuador, it would be required to comply with the country’s tax obligations, including:
+? Registration in the Single Taxpayer Registry.
+? Submission of VAT and income tax returns.
+? Issuance of receipts of income and/or withholding.
+? Payment of corresponding taxes.
+For digital services provided from abroad, registration in the Ecuadorian tax cadastre is voluntary. Companies registered in the cadastre must act as VAT collection agents for digital services.
+
+Solicitation and Promotion Rules
+Ontop does not actively promote or advertise its services in Ecuador, nor does it conduct localized marketing efforts. These practices further reduce the likelihood of regulatory scrutiny. Any future intention to promote services locally would require compliance with Ecuador’s strict advertising regulations and alignment with BCE guidelines.
+Conclusion
+Ontop’s operational model in Ecuador aligns with local regulations by leveraging qualified PSPs and maintaining foreign jurisdiction for its digital wallet. The company avoids regulatory complexities by refraining from local payment processing, advertising, and financial intermediation. To ensure continued compliance, Ontop must avoid direct involvement in Ecuadorian financial systems and closely monitor regulatory developments to adapt as needed.
+If Ontop expands its operations to include local payment processing or other regulated activities, it would need to incorporate locally and secure the necessary qualifications from the BCE or SB. For now, Ontop’s strategy of operating through intermediaries and limiting local presence ensures compliance while minimizing exposure to regulatory risks in Ecuador.
+For more information, please refer to 24.12.24 - ONTOP - Memorandum Regulatory analysis - Ecuador.pdf
+
+1 https://www.fdic.gov/deposit/diguidebankers/documents/fiduciary-accounts.pdf 
+2 https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits/ 
+3  For more information about Akerman’s memorandum, click here
+4 https://www.moderntreasury.com/learn/what-is-an-fbo-account
+5 Cal. Dep't of Fin. Prot. & Inn. Letter of Dec. 12, 2019, available at https://dfpi.ca.gov/wpcontent/
+uploads/sites/337/2020/01/MTA-Exemptions.pdf.
+6 Mass. Office of Consumer Affairs & Bus. Reg., Div. of Banks Letter to K. Carbide re: TandP, LLC d/b/a/
+Track-n-Pay, (Mar. 26, 2021) available at https://www.mass.gov/doc/opinion-21-001-licensing-requirementfor-
+business-providing-data-processing-and-payment-processing-services-as-described-march-26-
+2021/download; Fla. Dep't of Fin. Svcs., Notice of Declaratory Statement re: TandP,LLC (July 1, 2020)
+available at https://www.flrules.org/gateway/notice_Files.asp?ID=23708175.
+7 In the Matter of Wave Financial USA Inc., No. 2020-049 (Banking Comm'r of Tex. Dec. 16, 2020), at
+https://www.dob.texas.gov/sites/default/files/files/Laws-Regulations/orders/2020-049.pdf.
+
+8 For more information, please click here to see the email threat between Arturo, Thomas, and Carolina. 
+9 https://www.fincen.gov/fact-sheet-msb-registration-rule  
+10 31 CFR 1010.100(mm) (formerly 31 CFR 103.11 (z)) https://www.fincen.gov/person#:~:text=A%20%22person%22%20is%20an%20individual,all%20entities%20cognizable%20as%20legal
+11 https://sumsub.com/blog/what-is-the-fatf-travel-rule/ 
+12 CHAPTER 560 MONEY SERVICES BUSINESSES 560.208 (4) http://www.leg.state.fl.us/Statutes/index.cfm/Ch0831/index.cfm?App_mode=Display_Statute&URL=0500-0599/0560/0560.html
+13 Th 2024 Florida Statute Title XXXIII Chapter 560, Part I (560.103 [35]) http://www.leg.state.fl.us/Statutes/index.cfm/Ch0831/index.cfm?App_mode=Display_Statute&URL=0500-0599/0560/0560.html 
+14 Money services businesses seeking licensure in multiple states can now do so through a streamlined licensing process. Visit the Multistate MSB Licensing Agreement Program page to find o?ut more.
+15 For more information about Akerman’s memorandum, click here 
+16 18 U.S.C. § 1960(a).
+17 CAL. FIN. CODE § 2151.1.
+18 CAL. FIN. CODE § 2152(b).
+19 5 DEL. CODE. TIT. 5 § 2317.
+20 N.Y. BANKING LAW § 640.2(b).
+21 FLA. STAT. § 560.125(5) (2021).
+22https://uk.practicallaw.thomsonreuters.com/w-007-7982?transitionType=Default&contextData=(sc.Default)&firstPage=true#:~:text=Colombian%20regulation%20recognises%20reverse%20solicitation,a%20representative%20office%20in%20Colombia 
+
+23 Article 4.1.1.1.1. of Decree 2555.
+24 Ontop IC Operations LLC - Memo (DCC.24.07.2024) (VJ+FAS).pdf
+25https://resourcehub.bakermckenzie.com/en/resources/global-financial-services-regulatory-guide/latin-america/colombia/topics/how-do-the-licensing-requirements-apply-to-cross-border-business-in-your-jurisdiction
+26https://uk.practicallaw.thomsonreuters.com/w-007-7982?transitionType=Default&contextData=(sc.Default)&firstPage=true#:~:text=Colombian%20regulation%20recognises%20reverse%20solicitation,a%20representative%20office%20in%20Colombia 
+include this in the Workers ToS.
+---------------
+
+------------------------------------------------------------
+
+---------------
+
+------------------------------------------------------------
+
+
+
+
+
+
+
+
+
